@@ -1,0 +1,45 @@
+/// BEGIN 
+// Title : Analytical Philosophy
+{ // 1. Introduction : what is Analytical Philosophy?
+"What is a School of Thought?" In general philosophy, a school of thought is a collection of thinkers, traditions, and methodologies that share fundamental assumptions. Prominent examples include Rationalism, which prioritizes reason as the primary source of knowledge; Empiricism, which emphasizes sensory experience and evidence; Existentialism, which focuses on individual agency and meaning.
+
+"Metaphysics and Modelling." Metaphysics is the study of the fundamental nature of reality, existence, and being. Within a trialectical framework, metaphysics relates directly to modeling: constructing conceptual representations of how reality operates. 
+
+"Logic." Logic is the systematic study of valid inference and formal reasoning. In the trialectical view, logic represents the highest degree of order and determinism on reasoning, mapping statements to symbols and operators to ensure that conclusions follow necessarily from premises.
+
+"Defining traditional Analytical School." The Analytical School is characterized by an emphasis on clarity, precision, and the rigorous analysis of language to define concepts, express statements and perform reasoning. Rather than building grand, speculative systems in informal language, analytical philosophers break complex problems down into smaller, manageable components to examine their logical structure.
+    
+"Association with Mathematics and Science." Analytical philosophy is closely aligned with both mathematics and the natural sciences. From mathematics, it adopts formal symbolic systems and deductive rigor to eliminate ambiguity. From science, it adopts a respect for empirical evidence, testability, and progressive, collaborative problem-solving.
+
+"What is Trialectical Analytical Philosophy?" Besides the current academical view defining it otherwise (linking the Analytical School only to mathematics and formal logic), for this text and for trialectical analytical school the Analytical Philosophy is the philosophy concerned by the path between ideas. It dont focus on premises or conclusions, but cares for the inferential path between them, the deductive or inductive process rather the endpoints of the discourse. In this fashion, Analytical Philosophy is a branch of general philosophy and can investigate any other subject, its only bounded by the rules of inference defined on the subject, while mathematics just being one of most successfull subjects using logical inference rules.
+}
+{ // 2. Limitations of Formalism and the Role of Dialectics 
+"Inference. Formal Inference X Informal Inference." What is inference? Inference is a ruled or pattern-based connection between statements. To be as generic as possible, inference are not imediately attached to determinism or truth. Logic is a set of inferences ruled by truth, but is just a kind of inference. For example, inductive inference is connected by creativity, not by truth, the question on induction is whether is natural to conclude a statement from previous statements. An inferential step is not inductive if it is an idea that are not naturally followed by the previous statements. Natural induction is a principle, usually followed on metaphysical modelling which aims to decompose the process of modelling in smaller steps, each step naturally followed by the previous statements or to minimize the gap between ideas. Informal inference is an inference that is based on ordinary language, formal inference is an inference based on formal language, which requires the translation of a statement to that language by means of symbols and operators.
+    
+"Analytical Philosophy and Formalism." The Traditional Analytical School focused mainly on formal logic. As a formalism, it requires the translation of ideas on symbols, operators, notations, in order to perform their inference. It was successfull on mathematics, but not as much on other areas of general philosophy.
+    
+"The Limits of Strict Formalism." One of the primary limitations of traditional analytical philosophy is that rigorous formal logic cannot be easily applied to every domain of human experience. Complex ethical, social, or metaphysical problems resist pure symbolization, while relying solely on informal verbal language often leads to ambiguity.
+
+"Dialectical Modelling as a Bridge." In the trialectical analytical view, the gap between rigid formalism and informal language is bridged by dialectical modeling. Dialectics operates as a semiformal medium, combining symbols and operators with conceptual and verbal reasoning. Unlike logic, which is deductive and deterministic, dialectics is inductive and heuristic. It allows the thinker to navigate complex problems flexibly. However, because dialectical modeling relies on inductive reasoning, it can introduce artifacts and implicit assumptions. These assumptions are often reasonably justified rather than strictly proved, requiring constant vigilance from the analyst.
+
+"Socratic Dialectics as Recursive Understanding." Within this framework, Socratic dialectics is not merely a conversational technique, but a recursive structure for unfolding questions necessary for deep understanding. Alongside Hegelian and other dialectical forms, Socratic dialectics serves as a core instrument of analytical reasoning, working in tandem with formal logic and ordinary language rather than standing apart from them.
+}
+{ // 3. The Triad of Philosophical Postures 
+"Premises, Reasonings, and Conclusions." Every analytical inquiry involves three fundamental components: the starting premises, the inferential reasoning process, and the resulting conclusions. These correspond to three distinct philosophical postures: Principalist, Analytical, and Consequentialist.
+
+"Defining the Postures." 
+1. The Principalist Posture places emphasis on foundational principles and starting premises.
+2. The Analytical Posture places emphasis on the inferential process (the rigorous connection between premises and conclusions), valuing the validity of the path over the destination.
+3. The Consequentialist Posture places emphasis on outcomes, effects, and empirical alignment with reality.
+
+"The Natural Order of Postures." The trialectical analytical school establishes a specific hierarchy of prudence among these postures: Analytical first, Consequentialist second, and Principalist third. The analytical posture must lead, serving as the primary guide to intellectual responsibility. The consequentialist posture follows, acting as a check of evidence that rejects inconsistencies when theories collide with reality. The principalist posture is placed last, not because principles are unimportant, but out of intellectual prudence. Discovering undeniable guiding principles is an ultimate goal of the intellect; therefore, one must avoid assuming rigid principles prematurely, reserving principalism only for ideas that have been thoroughly tested and established.
+1. The Hierarchy of Importance (Logic, then Dialectics, then Language): An adept should place primary importance on formal logical demonstration, supported by natural inductive dialectical reasoning, and finally informal verbal discourse. Intellectual soundness flows downward from logic to dialectics, and from dialectics to informal statements.
+2. The Hierarchy of Postures (Analytical, then Consequentialist, then Principalist): When performing critical analysis, one must prioritize the validity of the reasoning process first, examine real-world consequences and evidence second, and rely on established principles third.
+3. The Process of Investigation (Dialectics, then Language, then Logic): In practice, investigation often moves in the reverse direction of soundness. An adept begins by exploring ideas through semiformal dialectical reasoning, articulates and refines those thoughts in natural language to communicate with others, and finally works to formalize the resulting insights into a rigorous logical framework.
+
+"The Necessity of a Minimal Logical Framework." While the school emphasizes prudence regarding fixed principles, it recognizes that analysis is impossible without a baseline logical framework. Logic itself is the strongest candidate for an undeniable starting principle. Adopting a minimal logical framework does not violate the natural order of inquiry; rather, it is a necessary expression of it, providing the essential foundation required for coherent thought to begin.
+}
+
+
+
+/// END
