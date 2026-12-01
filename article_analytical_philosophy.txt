@@ -3,13 +3,13 @@
 { // 1. Introduction : what is Analytical Philosophy?
 "What is a School of Thought?" In general philosophy, a school of thought is a collection of thinkers, traditions, and methodologies that share fundamental assumptions. Prominent examples include Rationalism, which prioritizes reason as the primary source of knowledge; Empiricism, which emphasizes sensory experience and evidence; Existentialism, which focuses on individual agency and meaning.
 
-"Metaphysics and Modelling." Metaphysics is the study of the fundamental nature of reality, existence, and being. Within a trialectical framework, metaphysics relates directly to modeling: constructing conceptual representations of how reality operates. 
+"Metaphysics and Modelling." Metaphysics is the study of the fundamental nature of reality, existence, and being. Within a trialectical framework, metaphysics relates directly to modeling: constructing conceptual representations of how reality operates.     
 
 "Logic." Logic is the systematic study of valid inference and formal reasoning. In the trialectical view, logic represents the highest degree of order and determinism on reasoning, mapping statements to symbols and operators to ensure that conclusions follow necessarily from premises.
 
 "Defining traditional Analytical School." The Analytical School is characterized by an emphasis on clarity, precision, and the rigorous analysis of language to define concepts, express statements and perform reasoning. Rather than building grand, speculative systems in informal language, analytical philosophers break complex problems down into smaller, manageable components to examine their logical structure.
     
-"Association with Mathematics and Science." Analytical philosophy is closely aligned with both mathematics and the natural sciences. From mathematics, it adopts formal symbolic systems and deductive rigor to eliminate ambiguity. From science, it adopts a respect for empirical evidence, testability, and progressive, collaborative problem-solving.
+"Association with Mathematics and Science." Analytical philosophy is closely aligned with both mathematics and the natural sciences. From mathematics, it adopts formal symbolic systems and deductive rigor to eliminate ambiguity. From science, it shares the rational positivist background, but relies much more on logical reasoning rather than experimental evidences.
 
 "What is Trialectical Analytical Philosophy?" Besides the current academical view defining it otherwise (linking the Analytical School only to mathematics and formal logic), for this text and for trialectical analytical school the Analytical Philosophy is the philosophy concerned by the path between ideas. It dont focus on premises or conclusions, but cares for the inferential path between them, the deductive or inductive process rather the endpoints of the discourse. In this fashion, Analytical Philosophy is a branch of general philosophy and can investigate any other subject, its only bounded by the rules of inference defined on the subject, while mathematics just being one of most successfull subjects using logical inference rules.
 }
@@ -23,8 +23,16 @@
 "Dialectical Modelling as a Bridge." In the trialectical analytical view, the gap between rigid formalism and informal language is bridged by dialectical modeling. Dialectics operates as a semiformal medium, combining symbols and operators with conceptual and verbal reasoning. Unlike logic, which is deductive and deterministic, dialectics is inductive and heuristic. It allows the thinker to navigate complex problems flexibly. However, because dialectical modeling relies on inductive reasoning, it can introduce artifacts and implicit assumptions. These assumptions are often reasonably justified rather than strictly proved, requiring constant vigilance from the analyst.
 
 "Socratic Dialectics as Recursive Understanding." Within this framework, Socratic dialectics is not merely a conversational technique, but a recursive structure for unfolding questions necessary for deep understanding. Alongside Hegelian and other dialectical forms, Socratic dialectics serves as a core instrument of analytical reasoning, working in tandem with formal logic and ordinary language rather than standing apart from them.
+    
+? What is Analytical Philosophy 
+:: *->*
+:: Premises -Inference> Conclusions
+:: Principalist -Analytical> Consequentialist 
+Here is an example of how a metaphysical model (Trialectics) is used to induce the concept of Analytical Philosophy. On ordinary language it can be translated as: In contrast to principalist or consequentialist postures which relies on principles or consequences, the Analytical Philosophy cares for the connection between ideas.
 }
 { // 3. The Triad of Philosophical Postures 
+"Truth and General Philosophy." Besides the previous unbounded definition of Analytical Philosophy, the main subject of Analytical Philosophy and General Philosophy remains the logical inference. The main subject of philosophy is to deduce or induce true statements about reality. The generalization of the concept of inference is just a natural path to expand the scope of analytical philosophy, yet is a path to be discovered and may not be explored on this text.
+    
 "Premises, Reasonings, and Conclusions." Every analytical inquiry involves three fundamental components: the starting premises, the inferential reasoning process, and the resulting conclusions. These correspond to three distinct philosophical postures: Principalist, Analytical, and Consequentialist.
 
 "Defining the Postures." 
