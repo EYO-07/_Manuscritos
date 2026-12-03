@@ -50,7 +50,53 @@ Here is an example of how a metaphysical model (Trialectics) is used to induce t
 "Dialectical Projection." In a Dialectical Framework, a metaphysical abstract structure is called a dialectical basis (the Hegelian Basis is one kind, and Trialectics is another). A projection is a procedure for representing a concept using the structure defined by the dialectical basis. In this section, we used a projection into trialectics to define Analytical Philosophy. 
 }
 { // 4. Tools of Analytical Philosophy
+This text is a kind of manifest for Trialectical Analytical Philosophy, so we will not discuss in full detail about each method. But some concepts should be known for any with interest to understand and adopt the Analytical Philosophy. 
     
+? What is Logic
+?? What is Reasoning 
+?? What is a statement 
+?? What is an inference 
     
+*->*
+Statement -Inference> Statement
+Premise -Inference> Conclusion
+(Statement,Inference,Reason)
+1. Statement is something that truth has a meaning. Is a information about something.
+2. Inference is a unit of reasoning. Inference connect previous statements (premises) to a conclusion. To perform an inference, it must be possible to recognize patterns on the form of those premises in order to reach the conclusion.
+3. Reason is a discourse of statements connected through inferences. 
+
+(*,->)
+(Statement,Inference)
+Statement ~ (True, False)
+Inference ~ (Valid, Invalid)
+On general reasoning we separate inference from statements, and their values of truth and validity are not imediately the same. Yet, on logic, inference can be represented as a statement and statement can contain implicit inference rules, so the values of statements and inferences are shared. Nevertheless that separation is important. For example, a logical theory cannot contains false statements on the main reason, but for a logical demonstration (a demonstration is a reasoning to demonstrate if a statement is true of false, it is not part of the main reason) its possible to demonstrate using false statements if connected by valid inferential rules. Thats the case for demonstration by absurd, which begins assuming that the conclusion is false, and by valid inferences reaching a contradiction. 
+    
+On Analytical perspective, an adept could perform an Analytical reasoning even if the premises and conclusions are demonstrated to be false. Thats because the Analytical reasoning is performed on inferential level, it verifies if the inferences are valid or not. That is the core of Analytical Reasoning.
+    
+"Modus Ponens." Is the logical inference for the statement representation of inference. An inference is essentially a link between premise and a conclusion, let says that P is a premise and Q is a conclusion, the statement version of this is represented by the operator ->, so the statement version of inference between P and Q becomes: P->Q. The modus ponens says that whenever someone sees both P and (P->Q) on a reason, its valid to add Q to the reason. So if you see the statement representation of an inference (P->Q) you can perform the inference codified on it (whenever you see P you can add Q), and reciprocaly if you have P and you conclude Q using valid inferential steps, you can add (P->Q). Modus Ponens is essential because it codifies the concept of inference itself.
+    
+"Operator Inferences." Whenever you see P and Q you can add (P and Q), whenever you see (P and Q) you can detach P or detach Q. That inference codifies the concept of "and" connecting with his statement representation.
+    
+"Modus Tollens." Is the logical inference which states that whenever you see (not Q) and (P->Q) you can add (not P), is the reciprocal of modus ponens. You can prove it right away by reductio ad absurdum: suppose (P) as the absurd hypothesis, then you can add (Q) from modus ponens, and you can conjoin (Q and not Q) with conjunction inference; (Q and not Q) is false, so its an absurd and the absurd hypothesis must be false (not P).
+
+The reader can conclude that the inference gives the operational meaning for logical formal statements, transforming the formal statements in reasoning procedures and connecting reasonings to the statement representation. The rigourous axiomatic development of logic is a subject for a formal logic theory exposition, but those concepts are of extreme importance for anyone following the path of Analytical Philosophy.
+    
+The set-theory has the modus ponens equivalent which could be stated as (X contained on Y) and (x in X) then (x in Y). While the modus tollens equivalent could be stated as (X contained on Y) and (y not in Y) then (y not in X). Its way more intuitive than the propositional counterpart, because the sets could be seen visually by means of venns diagrams.
+
+Space X Time 
+Set-Theory X Propositional Logic 
+Set-theory has a more spatial intuition, while propositional logic has a more temporal intuition. Both are of special importance in mathematics and in formal logic.
+    
+"Analytical Truth and Statement Truth." The inferential and statement value separation have a deeper meaning on Analytical School. The Analytical Posture was defined previously as the precedence care for the path between ideas than the endpoints of the discourse, it correspond exactly to the posture in which one verify the inferential validity of the discourse. That kind of truth, which correspond to the consistency of a set of ideas, are somehow different from the truth for each individual idea. The Analytical Truth or the Inferential Validity of a discourse can be truth even for a fictional universe. The truth value of a statement can be verified by isolating that statement from the other ideas of the discourse, while the analytical truth of a statement can only be verified through the relationship between that statement and those set of ideas that this statement belongs. The Analytical Truth has a meaning even on statements that are proved false on reality, because the Analytical Truth is a relational property of a statement over a set of ideas. 
+    
+"Analytical Truth and Contradiction." The analytical truth can withstand with proved false statements in reality or elsewhere, what it cannot do is to accept a contradiction. If within a same theory it is accepted X and (not X), that theory is not analytically true, because it has a contradiction. A theory that defies itself, contradicting previous statements through valid inferences are not analytically true. Accepting a contradiction on a theory, then anything can be proved true through reductio ad absurdum, it brokes the logic itself and it makes the theory unusable, because it cant distinguish true and false.
+
 }
 /// END
+
+
+
+
+
+
+
