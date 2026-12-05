@@ -69,7 +69,7 @@ Premise -Inference> Conclusion
 (Statement,Inference)
 Statement ~ (True, False)
 Inference ~ (Valid, Invalid)
-In general reasoning, we separate inference from statements, and their values of truth and validity are not immediately the same. Yet in logic, an inference can be represented as a statement, and a statement can contain implicit inference rules, so the values of statements and inferences are shared. Nevertheless, that separation is important. For example, a logical theory cannot contain false statements in the main reason, but in a logical demonstration (a demonstration is a reasoning to show whether a statement is true or false; it is not part of the main reason), it is possible to demonstrate using false statements if they are connected by valid inferential rules. That is the case for demonstration by absurdity, which begins by assuming that the conclusion is false and, through valid inferences, reaches a contradiction. 
+In general reasoning, we separate inference from statements, and their values of truth and validity are not immediately the same. Yet in logic, an inference can be represented as a statement, and a statement can contain implicit inference rules, so the values of statements and inferences are shared. Nevertheless, that separation is important. For example, a logical theory cannot contain false statements in the main reason, but in a logical demonstration (a demonstration is reasoning to show whether a statement is true or false; it is not part of the main reason), it is possible to demonstrate using false statements if they are connected by valid inferential rules. That is the case for demonstration by absurdity, which begins by assuming that the conclusion is false and, through valid inferences, reaches a contradiction. 
     
 From an Analytical perspective, an adept can perform Analytical reasoning even if the premises and conclusions are demonstrated to be false. That is because Analytical reasoning is performed at the inferential level; it verifies whether the inferences are valid or not. That is the core of Analytical Reasoning.
     
@@ -91,6 +91,8 @@ Set theory has a more spatial intuition, while propositional logic has a more te
     
 "Analytical Truth and Contradiction." Analytical truth can withstand statements proved false in reality or elsewhere; what it cannot do is accept a contradiction. If within the same theory both X and (not X) are accepted, that theory is not analytically true, because it contains a contradiction. A theory that defies itself, contradicting previous statements through valid inferences, is not analytically true. If a contradiction is accepted in a theory, then anything can be proved true through reductio ad absurdum; it breaks logic itself and makes the theory unusable, because it cannot distinguish true from false.
     
+In order to use formal logic on ordinary reasoning, one could just map informal statements using the words (not, and, or, then) into their respective formal operators. Any result from those operators in formal logic can be considered analytically true and can be added to the reason. The same works for results in set theory: if the subject contains categorical concepts and the statements can be mapped into categorical relations, results from set theory can be considered analytically true and can be added to the reason. 
+    
 "Scientific Method." Analytical Philosophy can discuss anything, but one of the most important subjects for rational thinking is the Scientific Method. Science is rooted in a logical background and borrows analytical results from logic and mathematics, yet it is not purely analytical, in the sense that a scientific theory aims to assert things about reality. The Scientific Method is important for the Analytical School because it discusses important analytical concepts that can be used beyond empirical science.
     
 In order to model the scientific method in a structured way, we will use the dialectical model called Natural Order Dialectics. The natural order dialectical basis is a structure for an asymmetric relationship between two entities (Main % Support). In contrast to Hegelian dialectics, the emphasis on the relationship is harmonic and comes from this induction:
@@ -101,17 +103,17 @@ Order % Chaos >> Equilibrium
 (Order % Chaos)[Existence]
 (Main % Support)[Objective]
 
-Natural Order dialectics models the conservative evolution of a being (what could be called natural evolution) stating that the order component is the main component, responsible for the preservation of good properties, and the chaotic component acts as support, preventing stagnation and enabling continuous conservative evolution. Natural order dialectics can model procedures that mix deterministic and heuristic components and is well suited to modeling the scientific method. 
+Natural Order dialectics models the conservative evolution of a being (what could be called natural evolution), stating that the order component is the main component, responsible for the preservation of good properties, and the chaotic component acts as support, preventing stagnation and enabling continuous conservative evolution. Natural order dialectics can model procedures that mix deterministic and heuristic components and is well suited to modeling the scientific method. 
 
 (Main % Support)[Objective]
 Main ~ Order ~ Concrete 
 Support ~ Chaos ~ Flexible
 (Observation % Questions)[Hypothesis]
-:: Observation ~ Evidences ~ Reality ~ Concrete ~ Order 
+:: Observation ~ Evidence ~ Reality ~ Concrete ~ Order 
 :: Questions ~ Mind ~ Flexible ~ Chaos ~ Support 
-(Hypothesis % Previsions)[Experiments]
+(Hypothesis % Predictions)[Experiments]
 :: Hypothesis ~ Formulation ~ Concrete ~ Order 
-:: Previsions ~ Analysis ~ Mind ~ Chaos 
+:: Predictions ~ Analysis ~ Mind ~ Chaos 
 Experiments // Testable Consequences of Hypothesis 
 (Results % Discussion)[Thesis]
 :: Results ~ Reality ~ Concrete ~ Order 
@@ -123,28 +125,40 @@ What is a Scientific Theory? It is a rational theory (a collection of theses and
     
 "(Observation % Questions)[Hypothesis]." Why does it happen? How does it work? The first can be induced by a counter-intuitive or paradoxical phenomenon (negative induction); the second can be induced by curiosity for a mechanical representation of the observed phenomenon (positive induction). Both can lead to a rational explanation, which is called a hypothesis. That set of observed phenomena and the questions that can arise from them can be seen as a puzzle, and solving the puzzle equates to finding a sound, coherent explanation. The Scientific Method guides those procedures through a set of principles; not every possible explanation that fits the observations and answers the questions can be accepted as a scientific proposition.
 1. Principle of Parsimony : In the same fashion as natural induction, the proposed hypothesis should be induced from the observations and questions and should not add unnecessary components. Only the elements that are strictly necessary to explain the phenomena should be present, and those elements should be as abstract as possible, avoiding cosmetic ornaments from esoteric or mythical literature.
-// The principle of parsimony should be followed for an Analytical theory, if that theory is intended to explain something about reality. The Analytical Philosophy can discuss about subjects beyond rationalism (religion, mysticism, esoterism), but for strict logical inferential analysis the parsimony is preferrable even on those subjects.
-2. Predictable Hypothesis : A scientific hypothesis cannot only explain observations passively. It must also be possible to make a prevision (an unknown, falsifiable statement about the subject).
+// The principle of parsimony should be followed for an Analytical theory, if that theory is intended to explain something about reality. Analytical Philosophy can discuss subjects beyond rationalism (religion, mysticism, esoterism), but for strict logical inferential analysis, parsimony is preferable even on those subjects.
+2. Predictable Hypothesis : A scientific hypothesis cannot only explain observations passively. It must also be possible to make a prediction (an unknown, falsifiable statement about the subject).
 // From an Analytical perspective, a theory can be passively descriptive about a system. For example, if someone designs a modeling structure that has benefits for human memorization, discussion, and analysis, it has analytical value even if it does not add any unknown information. If unnoticed, that is what has been done so far in this section.
 
-The path between observations, questions, until reaching hypothetical ideas can be seen as a logical path connected by weak inferences (in contrast to formal logic inferences). Parsimony can be seen as a principle that preserves natural induction between observations and successive ideas that could generate a sound hypothesis. On science, weak inferences can be seen not only on informal reasoning. On mathematical modelling, its often common the presence of inferences and inductions that are not backed by mathematical theorems or by valid mathematical operations, that flexibility are accepted on physics and science because the resulting mathematical formula may be tested anyways on experiments, so the analytical mathematical procedure becomes inconvenient.
+The path between observations and questions, until reaching hypothetical ideas, can be seen as a logical path connected by weak inferences (in contrast to formal logic inferences). Parsimony can be seen as a principle that preserves natural induction between observations and successive ideas that could generate a sound hypothesis. In science, weak inferences can be seen not only in informal reasoning. In mathematical modeling, the presence of inferences and inductions that are not backed by mathematical theorems or by valid mathematical operations is often common; that flexibility is accepted in physics and science because the resulting mathematical formula may be tested anyway in experiments, so the analytical mathematical procedure becomes inconvenient.
 
-"(Hypothesis % Previsions)[Experiments]." Once reasonable hypotheses are produced that can explain those questions and observations, it may be difficult to verify the validity of those hypotheses and their previsions directly. Part of the scientific procedure is the design of experiments that can test those previsions, or analytically mature those previsions in order to satisfy reality constraints (for example, current technological apparatus). On the methodological side, it is desirable that the experiment preserve certain good properties:
+"(Hypothesis % Predictions)[Experiments]." Once reasonable hypotheses are produced that can explain those questions and observations, it may be difficult to verify the validity of those hypotheses and their predictions directly. Part of the scientific procedure is the design of experiments that can test those predictions, or analytically mature those predictions in order to satisfy reality constraints (for example, current technological apparatus). On the methodological side, it is desirable that the experiment preserve certain good properties:
 1. Controlled Experiment : A controlled experiment is an experiment in which interference from unknown variables is minimized, so the possibility of an alternative explanation or even a coincidence becomes unlikely. This can be achieved by isolating the experiment into a subsystem and mapping each variable present.
 2. Reproducibility : The experiment should be reproducible, so that anyone with the correct apparatus and following the correct procedure will achieve the same results. A well-defined, rigorous description of requirements, as well as procedures for measurement and analysis, helps ensure this.
     
-There is a subtle connection between formal logic and science which is worth noting. The reality is objective, in the sense that it is more regular compared to the mind, you can test and demonstrate ideas effectively, while the human mind can be tricky with imprecision and bias. Science use the reality as the primary source of objectivity. The mathematics uses the formalization strategy as an attempt to inherit objective qualities of a mechanical process for the logical reasoning. The formal logic, with symbolic notation, well-defined operators, well-defined inferential procedures and properties creates a system in which one could appreciate a reasoning as if was a mechanical physical process in the reality.
+There is a subtle connection between formal logic and science which is worth noting. Reality is objective, in the sense that it is more regular compared to the mind; you can test and demonstrate ideas effectively, while the human mind can be tricky with imprecision and bias. Science uses reality as the primary source of objectivity. Mathematics uses the formalization strategy as an attempt to inherit the objective qualities of a mechanical process for logical reasoning. Formal logic, with symbolic notation, well-defined operators, and well-defined inferential procedures and properties, creates a system in which one can appreciate reasoning as if it were a mechanical physical process in reality.
+    
+"(Results % Discussion)[Thesis]" After careful documentation of the experiments, scientific reasoning returns to the analytical field; however, the truth that an experiment holds (the strength of evidence) is not considered true in the same way as a pure analytical result. So in scientific analysis, the scientist should take into account not only logical consistency, but also the relevance of the arguments used from observations, results, and previous theories. It is way messier than pure analytical reasoning from mathematics. 
+1. Significance : Modern science uses statistics to formulate measures of significance for experiments. Imagine a positive experiment, an experiment showing a signal toward the hypothesis—how strong is that evidence? How can we measure that strength? In order to measure how strong that evidence is, one can in reverse ask the probability that this signal is just a false positive:
+How strong is that evidence? 
+How low is the probability that this signal is just a false positive? 
+// In modern science, the false-positive hypothesis is called the null hypothesis.
+How low is the probability of obtaining that signal (=s) assuming the null hypothesis?
+// The probability of obtaining the signal s assuming the null hypothesis is already an inverse measure of significance; however, in probability it is often pointless to find a specific value s, because in continuous measures that probability is often zero, and the space of probability for continuous measures is managed through intervals instead. 
+How low is the probability of obtaining that signal or even stronger signals (>=t) assuming the null hypothesis?
+// For a valid experiment, a safe threshold is set (for instance, 5%), and a signal t is calculated so that the probability of signals t or >=t is less than this threshold. Every time an experiment s>=t occurs, the scientist knows that the probability of a false positive is less than 5%, so the confidence in that evidence is higher than 95%.
+Often one will see that an experiment was conducted under p<0.05 (or p<0.01), which is exactly that threshold which guarantees a confidence of >=95% (or >=99%).
     
 "Dialectical Modelling." 
-1. Dialectical Basis : is a conceptual abstract or metaphysical structure used to project other concepts on it.
-2. Dialectical Projection : is the process of modelling a concept by decomposing into components, each component associated with the components of the dialectical basis. 
-3. Principle of Natural Induction : the dialectical projections to obtain a dialectical model can be organized as a semiformal inductive reasoning. Is preferrable that it begins simple and each step adds a minimal addition to the model.
-4. Principle of Justification : its a good practice to comment-out justifications on plain informal language, in order to justify steps, relations and conclusions obtained through the model.
+1. Dialectical Basis : A conceptual, abstract, or metaphysical structure used to project other concepts onto it.
+2. Dialectical Projection : The process of modeling a concept by decomposing it into components, with each component associated with the components of the dialectical basis. 
+3. Principle of Natural Induction : The dialectical projections used to obtain a dialectical model can be organized as semiformal inductive reasoning. It is preferable that it begins simply and each step adds a minimal addition to the model.
+4. Principle of Justification : It is good practice to comment out justifications in plain informal language in order to justify steps, relations, and conclusions obtained through the model.
 
-Tools of Analytical Philosophy
+Tools of Analytical Philosophy:
 1. Language/Informal Logic 
 2. Formal Logic 
 3. Dialectical Modelling
 4. Socratic Dialectics 
+An adept of Analytical Philosophy should have a deep understanding of formal logic, which could be achieved by studying analytical mathematical disciplines or formal logic disciplines. The formal logic will give a strong baseline for logical reasoning, even when its not possible to effectively formalize the reasoning in informal discussions, the formal logic structure would be useful to identify fallacies. Understanding scientific discussions would put the analyst back into reality, as science requires strong logical background but cannot be constrained on well-behaved inferential rules or absolute evidences, it requires formal and informal reasoning skills. Socratic Dialectics and Dialectical Modelling would help the analyst to expand their domain beyond pure analytical and scientific fields from general philosophy.
 }
 /// END
