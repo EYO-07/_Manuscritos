@@ -1,5 +1,31 @@
 /// BEGIN 
 
+// =================================================================================================
+// Post/Articles
+
+? What people need to know 
+? What people have curiosity to know 
+?? Questions/Problems { Dialy Live }
+
+{ // Debate e Valores Intelectuais 
+    
+? Qual o melhor formato de Debate 
+?? Para formulação de bons argumentos 
+?? Para engajamento de público 
+? Diferenças entre Debate Ao-Vivo e Debate por Escrito (Correspondências/Posts/Emails) 
+
+}
+
+{ // Fé 
+
+Eu sou fundamentalmente agnóstico, mas eu sou adepto de um modelo metafísico para tentar intelegir sobre a realidade que acaba induzindo naturalmente a possibilidade de sua existência. É uma existência limitada, não é uma entidade definida como o supremo de qualquer atributo benigno, mas uma existência que segue o seu próprio arquétipo, o que limita seu escopo de atuação. Do ponto de vista analítico, o conceito de fé, especialmente a fé cristã é interessante de ser abordado. Como estamos vivendo tempos sombrios acho que vale a pena refletir.
+    
+// ...
+
+Por que a fé cristã é a mais difícil? Por que as outras religiões, como o espiritismo, o candomblé, as experiências espirituais parecem ser mais evidentes? O mundo físico não foi feito para influência direta do mundo espiritual, a influência deve ser sempre indireta, os bons espíritos não podem interferir de maneira invasiva no mundo físico, não podem controlar pessoas, não podem violar o livre-arbítrio. O mundo físico é dos seres vivos, o mundo espiritual somente pode atuar como suporte, violar esta regra é uma inversão da ordem natural. Os bons espíritos agem através das boas pessoas, eles inspiram e ajudam através da intuição das boas pessoas, elas atuam a todo momento, porém elas não podem demonstrar ego, o que faz com que presença deles seja inconclusiva. Justamente por conta disso que se faz necessário o exercício da fé. Os maus espíritos, estes possuem ego, eles não ligam para as regras do mundo espiritual, eles invadem, eles possuem, eles incorporam, porém todos estes fenômenos são invasivos e dependem do aumento de caos no mundo físico e caos na mente das pessoas. A fé em religiões invasivas não tem o mesmo significado que a fé cristã, pois é um tipo de fé que se baseia em evidências, porém são evidências que mascaram conclusões equivocadas. A fé cristã é verdadeiramente um exercício de fé, pois não há argumentos lógicos conclusivos, você precisa construir sua fé através da sua experiência de vida, o intelecto é necessário, porém insuficiente para o correto exercício da fé. Deus e sua criação atuam desta maneira. O fenômeno da criação é inequívoco e parece apontar para uma direção, porém ela não demonstra ego, então todos os questionamentos sobre a existência de Deus são racionalmente válidos. Não obstante, tais questionamentos apenas demonstram que o criador segue as suas próprias regras, Deus não impõe sua existência, ele não força as pessoas a acreditarem nele, ele atua de maneira silenciosa. Algo é verdadeiro se ele pode ser questionado a todo momento e ainda fazer sentido. Então o arquétipo divino é paradoxal em sua natureza, ele não pode se impôr como verdade. Por isso a fé cristã e a fé no arquétipo divino é mais difícil, pois ela não se baseia em evidências conclusivas. Infelizmente o arquétipo divino depende das pessoas, se as boas pessoas perderem a fé e cederem para o mal, os bons espíritos não poder atuar. Se as boas pessoas não aprimorarem sua intuição, se elas não conseguirem se tornar instrumentos do bom mundo espiritual, não haverá nada que possa ser feito, o bom mundo espiritual depende de heróis, depende de pessoas que façam o bem mesmo que não exista nenhuma esperança. O maior desafio de fé é estar disposto a se tornar um mártir, e o martírio será real e inevitável se as boas pessoas abandonarem seus heróis.
+    
+}
+
 // Generic Socratic Dialetics and Inductive Reasoning 
 // ... it could be used to create curated socratics or dialectical inductive reasonings 
 // ... they are mainly threads of thoughts, eventually becoming something useful for learning 
@@ -55,7 +81,115 @@ Friendliness: Warmth and agreeableness in daily social interactions.
 Courage: Mastering fear and confidence.
 Righteous Indignation: Feeling anger at unearned good fortune or injustice.
 
+{ Fundamental Knowledge } [ Epistemology ]
+? What sort of knowledge all humans should engage to understand 
+? What sort of experiences all humans should pass 
+1. (Living) Practical Knowledge : to live as an human, general.
+2. (Occupation) Specialized Knowledge : to do something, specialized. 
+3. (Consciousness) Fundamental Knowledge : to consciousness maturation, general. 
+. 
+"Human Purpose by Natural Order Philosophy." What is the meaning of human existence? Thats one kind of the question that eventually all humans may ask, at least once, often on circunstances of lack of motivation. The fundamental purpose of all beings is evolution. Specific for humans, the evolution of consciousness is of most importance, because humans are the first species to achieve enough intellect to do so. How we pursue or expand the consciousness is up to each individual, but in the end, all humans somehow contribute to that purpose, even or specially when questioning the human existence ifself. Living as human, having a family, interact with others socially, all of that are part of human experience which contribute for each one consciousness maturation. Yet, there are contributions which one can engage or pursue alone, even without having a family or any social interaction. 
+.
+Labor(Occupation % Living) % Liberty(Consciousness)
+
 }
+{ /// Faith 
+
+[ Faith ] { Philosophy }
+? What is faith 
+?? Faith ~ Hope 
+?? Faith ~ Religion 
+??? Faith ~ Creator 
+??? Faith ~ Purpose 
+?? Faith X Hardships
+    
+"Faith and patience." 
+
+Divine Archetype ~ Inconclusive 
+Evil Archetype ~ Conclusive 
+
+}
+{ /// Scientific Method 
+    
+A {C} // C is a context for a statement A
+(A->B) // A->B is a sequence from A to B
+(Question->Hypothesis){Observation} -> (Experiment/Deduction){Demonstration}
+? What is scientific method 
+?? What the principles that guides the hypothesis formulation 
+?? What the principles that guides the demonstration 
+
+(Observation % Question)[Hypothesis] -> (Testifiable Previsions)[Experiment]
+
+[ Scientific Method ]
+(Main % Support)[Objective]
+Main ~ Order ~ Concrete 
+Support ~ Chaos ~ Flexible
+(Observation % Questions)[Hypothesis]
+:: Observation ~ Evidences ~ Reality ~ Concrete ~ Order 
+:: Questions ~ Mind ~ Flexible ~ Chaos ~ Support 
+(Hypothesis % Previsions)[Experiments]
+:: Hypothesis ~ Formulation ~ Concrete ~ Order 
+:: Previsions ~ Analysis ~ Mind ~ Chaos 
+Experiments // Testifiable Consequences of Hypothesis 
+(Results % Discussion)[Thesis]
+:: Results ~ Reality ~ Concrete ~ Order 
+:: Discussion ~ Analysis ~ Mind ~ Chaos
+Thesis // Hypothesis that survives analytical consistency with results, observations, and accepted thesis.
+(Experiments % (Thesis % Hypothesis) )[ Scientific Theory ]
+? What is scientific method 
+?? What principles guides the hypothesis formulation 
+??? What is a testifiable hypothesis 
+??? What is a falsifiable hypothesis 
+??? What is the parsimony principle 
+?? What principles guides the experiment design 
+??? What is the concept of controlled system 
+??? What is reproductibility 
+??? What is replication, randomization and blinding 
+?? What principles guides de analysis of results 
+??? What is null-hypothesis and how it measures the significance of results 
+
+? What arguments could be used against an evidence 
+:: 1. Interference of unknown variables 
+:: 2. Noise or chaotic interference 
+:: 3. 
+
+Interference, Reproductibility, 
+
+(Questions->Hypothesis){Observation} 
+-> (Hypothesis->Experiments)[Demonstration]
+-> (Results X Hypothesis)[Analysis]
+
+? What is falsifiability 
+
+1. Why it happens? How it works?
+2. Counter-intuitive phenomenon
+3. A paradoxical phenomenon
+4. Something that ... curiosity
+    
+}
+{ /// Truth 
+    
+? What is truth 
+?? When someone says that something is true, what it means 
+?? When someone says that something is false, what it means 
+
+Statement ~ (True,False)
+True Statement < Description of Reality as it is * Space
+True Statement < Prevision of Reality that could be tested * Space
+
+Truth ~ Reality X Mind 
+Truth ~ Statement 
+Truth ~ (Verifiable, Not-Verifiable)
+    
+Analytical Truth X Endpoint Truth     
+    
+}
+{ /// Values
+
+
+    
+}
+
 // ================================================================================================
 // Programming/Computing
 {
@@ -481,6 +615,21 @@ Unknown X Unknownable
 ? O que um senador pode fazer 
 ? Quais equívocos de atribuições são comuns
 
+[ Opressão ] { Sociedade }
+"Opressão. Condições alheias à própria vontade." Todo ser humano precisa conviver e se sujeitar à circunstâncias alheias a sua própria vontade, sejam circunstâncias impostas pelo que consideramos ser a sociedade legítima (leis, instituições), sejam impostas por motivo de força maior, mesmo que de maneira ilegítima (criminosos, invasões estrangeiras). O termo opressão consegue sintetizar a definição de condições alheias à vontade.
+? Qual a postura que um ser humano deve ter frente à opressão 
+Opressão ~ ( Natural, Social(Legítima,Ilegítima(Criminal,Corrupção)) )
+Opressão < (Natural,Criminal,Corrupção) 
+?? Como o ser humano lida/deve lidar com a opressão natural 
+::: A opressão natural é enfrentada através do trabalho, da criação, da colaboração social. 
+?? Como o ser humano lida/deve lidar com a opressão social legítima
+::: A opressão social legítima é considerada uma imposição necessária para convivência, não cometer crimes, contribuir socialmente com trabalho, etc. Tal opressão social não deve ser combatida, mas ainda assim é interessante desenvolver posturas, como disciplina, mindset e capacidade de adaptação para conseguir lidar mais facilmente com os desafios.
+?? Como o ser humano lida/deve lidar com a opressão social ilegítima 
+??? Como o ser humano deve lidar com a criminalidade, com outros seres humanos que se revoltaram com o sistema de colaboração social 
+??? Como o ser humano deve lidar com a corrupção, com os desvios de propósito do sistema de colaboração social 
+"Toda opressão legítima é ilegítima para alguém." As pessoas tem opiniões diferentes, um sistema de colaboração social que requer a imposição de regras se torna uma opressão ilegítima para pessoas que não concordam com o sistema. Até mesmo em uma democracia, que tenta maximizar a legitimidade do sistema, a minoria será inevitavelmente oprimida.
+? A democracia com direitos fundamentais é o melhor sistema para lidar com a relatividade do que é legítimo ou não 
+
 }
 // =================================================================================================
 // Spirituality
@@ -505,8 +654,65 @@ Unknown X Unknownable
 4. Demoniac Dissonance (Mind/Consciousness corruption affecting ones behaviour)
     
 }
+// =================================================================================================
+// Psychology
 
+Sociopatia%Ignorância ~ Demiurgos%Demônios
+
+// =================================================================================================
+// Economy
+{
+Brazil Economics X Keynesianism
+1. Only Expansionary Keynesianism Motivation 
+2. High Taxes and Spending Cap 
+3. Central Bank Policy Orthodox Constraints against Keynesianism Motivation 
+4. Focus on Aggregate Demand without caring for wealth accumulation 
+    
+"Neokeynesianismo Esquizofrênico." A política econômica brasileira sob o atual governo petista ...
+
+"Desenvolvimentismo Social." A economia brasileira é subconsumida; a solução é redistribuir renda para baixo, expandir o crédito, e o Estado constrói a capacidade produtiva para absorver a demanda. O juro deve ser baixo para que o crédito flua e a dívida não sufoque o gasto.
+
+1. Subconsumo
+2. Subinvestimento 
+3. Subcompetitividade 
+
+Quando se redistribui a renda para baixo, o estado tira a renda de quem tem maior capacidade de investimento e coloca a renda em quem tem apenas capacidade de consumo, o que faz com que a economia gire em torno do consumo e não da produção. 
+    
+[ Social-Desenvolvimentismo ] { Economia }
+? O que é a teoria econômica de social-desenvolvimentismo
+?? Quais as principais teses 
+::: Crescimento da Economia pela Expansão do Consumo de Massa.
+;;;; Consumo de Massa não Aumenta a Complexidade da Economia. É um estímulo direto para maior consumo do que já existe. 
+;;;; Foco no Consumo de Massa e não no acúmulo de riqueza. Não estimula o aumento da capacidade de alocar recursos em investimentos (este sim que pode aumentar a complexidade da economia).
+?? Quais as principais críticas 
+??? Analogia do Social-Desenvolvimentismo com Moto-Perpétuo 
+??? Analogia a Crescimento Econômico Cancerígeno 
+? Como o modelo é aplicado no atual governo brasileiro 
+
+"Crescimento Cancerígeno X Crescimento Cerebral." Social-Desenvolvimentismo não tem previsão de estabilização do crescimento e não tem mecanismo que garanta aumento de complexidade (novos serviços, novas tecnologias, novas soluções), apenas crescimento do que já existia. O crescimento econômico deve ser análogo ao crescimento cerebral, ele deve aumentar em complexidade e deve eventualmente convergir, não aumentar indefinidamente. O social-desenvolvimentismo não prevê estabilização e não garante aumento de complexidade, o aumento de consumo não induz diretamente a inovação. 
+}
 // =================================================================================================
 // ... 
 
+(Reading % Socratic Dialectics)[Building Socratic Dialetics]
+
 /// END 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
