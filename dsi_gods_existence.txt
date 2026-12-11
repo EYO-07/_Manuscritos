@@ -1,26 +1,83 @@
 /// BEGIN 
 
 "God exist?" From analytical perspective, the existence of a monotheistic God is not a simple question. Because it is sensible to what definition of God being used, which is broader than the traditional christian view. For a scientist, that question can be simplified as metaphysical question, it cannot be verified by current empirical technology, so from a scientific perspective, is not a valid question. However from analytical and for general philosophy that question is an interesting intellectual exercise, even if no sound answer could be provided by the discussion itself. One could say, that is not just interesting, but fundamental for human intellect, is interesting that every one tries to investigate those questions in order to mature your own consciousness.
+    
+[ Theism X Atheism ] { Monotheist God }
+? Does God exist
+?? Definition of God
+Definition < (Name, Properties) ~ (External Form, Internal Content)
+::: Classical Theism, Deism, Demiurgic, Pantheism, Panentheism, Emergentism
+'God as an inert, unconscious force of nature is functionally identical to atheism and thus outside the scope of meaningful debate.'
+'God definition should have agency, consciousness, and intentional causal priority.'
+??? Attributed Properties 
+:::: Power & Scope: Omniproperties X Maximal Properties
+:::: Origin: Pre-existent X Emergent
+:::: Intervention: Creator-only (Deistic) X Continuous Intervention
+:::: Consciousness: Personal/Intentional X Impersonal/Consciousness of Reality
+:::: Teleology: Purpose-driven for Mankind X Aesthetic/Artistic Creation
+:::: Status of Humanity: Anthropocentric (Central) X Egalitarian (Equal to all existence)
+??? Teleological Necessity
+???? Is a unified purpose for creation strictly necessary, or merely implicit in the definition of God
+??? Models of Divine Power & Agency
+???? Classical "Omni" God
+????? Contradictions in "Omni" Attributes
+?????? Omnipotence X Logic: Paradox of the Stone (Can God create a logically impossible state?)
+?????? Omniscience X Human Free Will
+::::::: Attempted Resolution: Molinism (Middle Knowledge)
+?????? Omnipotence X Omniscience (Divine Freedom)
+??????? If God foreknows His own choices, can He truly choose
+???????? Is Classical Theisms "single, eternal act of will" merely a semantic loophole, reducing God to a deterministic, unconscious force
+?????? Omnibenevolence X Evil (The Problem of Theodicy)
+::::::: God permits heinous acts to preserve Free Will {Benevolent, Omni, Free-Will}.
+???????? (Prevention) Why not allow the evil choice to form, then intervene to prevent the victim's suffering and the offender's ruin?
+???????? (Restoration) Why is the innocent victim not immediately restored after a heinous act?
+::::::: Theodicy Response (Soul-Making & Moral Autonomy): God cannot create a "padded/fake" moral environment if He is to genuinely test and develop souls.
+;;;;;;;; (Moral Priority) Does this imply the criminals moral test outweighs the victims life and suffering 
+;;;;;;;; (Civilization vs. God) Human societies actively eliminate environments that permit heinous crimes. Did God fail to foresee civilizations moral progress, or is human law actively subverting Gods soul-making design
+???? Non-Omni & Alternative Models
+????? Maximal God (Power bounded by logic/nature)
+????? Limited/Finite God (Drops omnipotence)
+?????? How do non-omnipotent definitions resolve the existence of evil
+????? Demiurgic God
+?????? Good Demiurge (Benevolent but constrained by pre-existing matter)
+?????? Evil/Flawed Demiurge (Creation as error or prison)
+????? Emergent God
+?????? God as a higher, emergent consciousness of reality rather than its pre-existent cause
+? Divine Hiddenness
+:: May God, as spiritual being, cannot manifest itself into reality
+;;; Spiritualistic religions performs kinds of spiritual manifestations
+???? Why God as spiritual being, supposely more powerful than the other spirits could not perform any spiritual manifestation 
+?? If God exists, why did He not make His existence undeniable
+? Existential & Axiological Consequences {If God Does Not Exist}
+?? Ontological Status of Higher Values
+??? Do love, friendship, and spiritual experiences genuinely exist in a godless universe
+??? Are higher feelings transcendent (pointing back to purpose/creator), or merely evolutionary byproducts—transient phenomena emerging from biological complexity
+?? Nihilism & Belief
+??? How does the threat of existential nihilism distort or motivate personal belief in God
 
-[ Theism X Atheism ] { Monotheist God } 
+{ // [ Theism X Atheism ] { Monotheist God } 
 ? Does God exist 
 ?? Definition of God 
 ::: Classical Theism, Pantheism, Panentheism, Deistic, Demiurgic
-??? God as a force of nature instead of a form of consciousness 
-???? Isnt this definition making God just a natural phenomenon, instead of a volitional being 
-'God as an inert, unconscious phenomenon is not much different from an atheistic view, so its not considered a meaningful question.'
-??? God ~ Unified Purpose of Creation 
-???? Is a unified purpose of creation necessary or implicit in the definition of God
+Definition < (Name,Properties) ~ (External Form,Internal Content)
+??? What common properties is attributed to God 
+:::: Omniproperties X Maximally Properties, Pré-existent X Emergent, Ability to Intervene on Physical World, Consciousness Attributes, Ways of action on physical world, Started the Creation X Continuously Intervention, Designed with a Purpose for Mankind X Designed as an Artist, Sees the mankind as central X Sees all the existences equally
+'God as force of nature, inert, unconscious phenomenon is not much different from an atheistic view, so its not considered a meaningful question.'
+??? Is a unified purpose of creation necessary or implicit in the definition of God
 ??? Gods "omni" definitions 
 ???? Contradictions in Gods "omni" definitions 
 ????? Paradox of the Stone (Omnipotence) 
+?????? Omnipotence X Logically impossible statement 
 ????? Omniscience X Free Will 
+?????? Molinism 
 ????? Omnipotence X Omniscience 
 ?????? If He already knows what He will choose, can God choose
+??????? From classical theism, isnt saying that 'God acts in a single, eternal act of will' just a semantic loophole, same as the saying that 'God is an unconscious force of nature' 
 ????? Omnibenevolence X Evil (Theodicy) 
 ?????? If God permits the initiation of a heinous act to preserve free will, why does He not punish the evil choice right away to prevent the suffering of the victim and the suffering of the offender itself {Benevolent, Omni, Free-will}
 ::::::: (Theodicy) In Order to educate or effectively test morality God cannot create a fake environment
-;;;;;;;; So the moral education of a criminal or the test of morality of a criminal is more important than the life of the victim 
+;;;;;;;; So the moral education of a criminal or the test of morality of a criminal is more important than the lives of his victims
+;;;;;;;; If the current society can educate persons without permitting heinous acts, why God could not. It could not foresee the development of civilization. Or the current society is going against Gods will, preventing excellence of moral virtues to arise 
 ?????? Why is the innocent victim not restored right away after a heinous act {Benevolent, Omni, Free-will}
 ???? Gods maximal definitions 
 ???? Definitions of God that drop omnipotence 
@@ -39,7 +96,9 @@
 ? If God does not exist, do love, friendship, and other higher spiritual feelings exist
 ?? Are higher spiritual feelings transcendent from the physical world (which could inherently connect to the concept of God, creator, purpose), or are they just a byproduct of instincts—a transient phenomenon emerged from the complexity of living beings
 ?? What is the impact of nihilism on ones personal belief in God
+}
 
+{ // ...
 1. The God emergence arises from the oscillation from non-existent chaos to creation 'big-bang'
 2. God as the supreme being, highest emergent conscience before creation (pré-omni)
 3. God still exists, but as the weakest spiritual being after creation (minimal potency)
@@ -56,7 +115,8 @@ Moral Narcisism/Victim Prop
 1. Its easier to believe in God and purpose of creation if one believe in higher spiritual feelings
 2. Its difficult to believe in God and purpose of creation if one have not experienced higher spiritual feelings
 >>> Did love, friendship, care, harmony, peace, higher spiritual feelings exists ?
- 
+}
+
 "God exist?" A direct probing/investigation of the statement 'God exist' isnt the best approach to investigate the existence of an intangible entity. The strategy that could lead to a more meaningful debate/discussion is to induce related questions from the main question. If one wish to only keep the main question as it is, then the discussion for short is that God as an intangible entity could or not exists, but is possibly unfalsifiable.
     
 "If God didnt exist? How about the higher spiritual feelings?" Did love, friendship, care, harmony, peace, and all other higher spiritual feelings exists? A person which is deprived of such feelings, may not easily believe in God and the possibility that the reality was created with a good purpose becomes unlikely. Those feelings gives to us the sentiment that the reality was created with a good purpose, and that leads naturally with the thesis that may a benevolent God exist and created the world.
