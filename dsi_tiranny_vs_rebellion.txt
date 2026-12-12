@@ -1,23 +1,29 @@
 /// BEGIN 
 
-// notation : >> is a hypothesis branch 
+// notation : >> is an hypothesis branch 
+.
 [ Tiranny X Popular Rebellion ] 
 Tiranny ~ Knock-on Effect
 Popular Rebellion ~ Entropy 
 'Tiranny acts on knock-on effect, by fear and by coercive measures, while popular rebellion has a more entropic nature, unorganized and may be dependent of emergence of leaderships.'
-? Main strategies from tiranny side and from Rebellion side 
+? Main strategies from Tiranny side and from Rebellion side 
 >> Tyranny 
 ::: Fear Propagation, Exemplary Cohertion, Information Siloing, Co-optation
 >> Rebellion
-::: Systemic Overload, Distributed Friction, Memetic Contagion, Asymmetric Exhaustion
+::: Systemic Overload, Distributed Friction, Stigmergy/Memetic Contagion, Asymmetric Exhaustion 
 ? How a popular rebellion could face a tiranny effectively 
+?? Is effective to build visible leadership for rebellion 
 >> All leadership candidates defend self/narrow views, not shared by others 
-??? In this scenario, is there a strategy to face the tiranny 
 >> There are at least one leadership candidate which defend common goals 
 >>> People itself have stubborn narrow views that prevent cohesion
-???? In this scenario, is there a strategy to face the tiranny 
 ?? How does the entropy side achieve coordination without replicating the tyrannys single-node vulnerability 
 >> Suppose the tiranny effectively protects its single-node vulnerability
-??? In this scenario, is there a strategy to face the tiranny 
+? How internet, digital currency, automatic data procedures reshapes the environment for Tiranny X Rebellion 
+.
+Mass-Ideology(NPC Behaviour) X Intellectual Freedom ~ (Tiranny X Rebellion) 
+Fundamentalist Religion X Freedom of Faith ~ (Tiranny X Rebellion) 
+
+1. Ignorance as Tiranny
+2. Internet, Automatic Procedures, Digital Currency 
 
 /// END 
