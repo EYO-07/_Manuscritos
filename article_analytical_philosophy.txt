@@ -1,6 +1,6 @@
 /// BEGIN 
-// Title : Analytical Philosophy
-{ // 1. Introduction : What is Analytical Philosophy?
+// Title : Analytical Philosophy 
+{ // 1. Introduction : What is Analytical Philosophy? 
 "What is a School of Thought?" In general philosophy, a school of thought is a collection of thinkers, traditions, and methodologies that share fundamental assumptions. Prominent examples include Rationalism, which prioritizes reason as the primary source of knowledge; Empiricism, which emphasizes sensory experience and evidence; and Existentialism, which focuses on individual agency and meaning.
 
 "Metaphysics and Modeling." Metaphysics is the study of the fundamental nature of reality, existence, and being. Within a trialectical framework, metaphysics relates directly to modeling: constructing conceptual representations of how reality operates.     
@@ -30,7 +30,7 @@
 :: Principalist -Analytical> Consequentialist 
 Here is an example of how a metaphysical model (Trialectics) is used to induce the concept of Analytical Philosophy. In ordinary language, it can be translated as: In contrast to principalist or consequentialist postures, which rely on principles or consequences, Analytical Philosophy cares for the connection between ideas.
 }
-{ // 3. Analytical Philosophy Projected into Trialectics  
+{ // 3. Analytical Philosophy Projected into Trialectics 
 "Truth and General Philosophy." Beyond the previous unbounded definition of Analytical Philosophy, the main subject of Analytical Philosophy and General Philosophy remains logical inference. The main subject of philosophy is to deduce or induce true statements about reality. The generalization of the concept of inference is a natural path to expand the scope of analytical philosophy, yet it is a path still to be discovered and may not be explored in this text.
     
 "Premises, Reasonings, and Conclusions." Every analytical inquiry involves three fundamental components: the starting premises, the inferential reasoning process, and the resulting conclusions. These correspond to three distinct philosophical postures: Principalist, Analytical, and Consequentialist.
@@ -49,8 +49,15 @@ Here is an example of how a metaphysical model (Trialectics) is used to induce t
     
 "Dialectical Projection." In a Dialectical Framework, a metaphysical abstract structure is called a dialectical basis (the Hegelian Basis is one kind, and Trialectics is another). A projection is a procedure for representing a concept using the structure defined by the dialectical basis. In this section, we used a projection into trialectics to define Analytical Philosophy. 
 }
-{ // 4. Tools of Analytical Philosophy
+{ // 4. Tools of Analytical Philosophy 
 This text is a kind of manifesto for Trialectical Analytical Philosophy, so we will not discuss each method in full detail. However, some concepts should be known by anyone interested in understanding and adopting Analytical Philosophy. 
+    
+Tools of Analytical Philosophy:
+1. Language/Informal Logic 
+2. Formal Logic 
+3. Dialectical Modelling
+4. Socratic Dialectics 
+An adept of Analytical Philosophy should have a deep understanding of formal logic, which could be achieved by studying analytical mathematical disciplines or formal logic disciplines. The formal logic will give a strong baseline for logical reasoning, even when its not possible to effectively formalize the reasoning in informal discussions, the formal logic structure would be useful to identify fallacies. Understanding scientific discussions would put the analyst back into reality, as science requires strong logical background but cannot be constrained on well-behaved inferential rules or absolute evidences, it requires formal and informal reasoning skills. Socratic Dialectics and Dialectical Modelling would help the analyst to expand their domain beyond pure analytical and scientific fields from general philosophy.
     
 ? What is Logic
 ?? What is Reasoning 
@@ -154,11 +161,66 @@ Often one will see that an experiment was conducted under p<0.05 (or p<0.01), wh
 3. Principle of Natural Induction : The dialectical projections used to obtain a dialectical model can be organized as semiformal inductive reasoning. It is preferable that it begins simply and each step adds a minimal addition to the model.
 4. Principle of Justification : It is good practice to comment out justifications in plain informal language in order to justify steps, relations, and conclusions obtained through the model.
 
-Tools of Analytical Philosophy:
-1. Language/Informal Logic 
-2. Formal Logic 
-3. Dialectical Modelling
-4. Socratic Dialectics 
-An adept of Analytical Philosophy should have a deep understanding of formal logic, which could be achieved by studying analytical mathematical disciplines or formal logic disciplines. The formal logic will give a strong baseline for logical reasoning, even when its not possible to effectively formalize the reasoning in informal discussions, the formal logic structure would be useful to identify fallacies. Understanding scientific discussions would put the analyst back into reality, as science requires strong logical background but cannot be constrained on well-behaved inferential rules or absolute evidences, it requires formal and informal reasoning skills. Socratic Dialectics and Dialectical Modelling would help the analyst to expand their domain beyond pure analytical and scientific fields from general philosophy.
+"Socratic Dialectics." For Trialectical Analytical School the Socratic is not merely a conversational method, it is a structured tool for investigation about a suject. There are two main kinds of Socratic Dialectics, one for theory exposition, which covers the basics from a subject and the other is for investigation. The former is responsible to resume and map important concepts about a subject, while the last is responsible for investigation and would not care much for organization and simplicity. A socratic as a structure helps one organize a complex subject while emphasizing important problems without a long documentation. In the age of large-language-models, those socratics could easily be transformed into an textual exposition.
+
+Socratic [ Truth ] { Philosophy }
+? What is truth 
+Truth < (Statement,(True,False)) ~ (Object,Values)
+Primary(True,False) | Empirical(Falsifiable,Unfalsifiable) X Analytical(Justifiable,Unjustifiable)
+:: true and false are the essential values of truth for statements 
+:: falsifiable and unfalsifiable are derivated values of truth about the ability to test the truth value 
+:: justifiable and unjustifiable are derivated values of truth about the ability to infer from other statements 
+?? What is a statement 
+??? Statement ~ Prevision 
+:::: Statement is a prevision (not necessarily linked to time): restriction over a multiple scenario outcome 
+????? Can a non-restrictive (tautology) statement holds truth value 
+????? Can a single scenario possibility be a statement 
+????? Can the denial of a non-restrictive statement be a statement 
 }
 /// END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
