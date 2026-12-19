@@ -11,10 +11,12 @@ Socratic [ Communism ] { Ideology }
 ???? What classes exists on actual society 
 ::: Exploration by Surplus value of Work 
 ???? What is surplus value of work 
-????? How surplus value of work justifies communist statements about loan, renting, and other financial activities 
+????? How surplus value of work justifies communist statements about interest, renting, and other financial activities 
 ????? Surplus value of work theory consider intellectual work 
 ????? Surplus value of work theory consider risk 
 ???? What defines exploitation 
+::::: Extraction of [surplus value] from [value produced] by [third-party workers] justified by ownership of [means of production]
+????? How the concepts of ownership and exploitation links together 
 ::: Dictatorship of Proletarian 
 ::: Withering of state 
 ::: Historical materialism, economic base determines the superstructure  
@@ -23,7 +25,7 @@ Socratic [ Communism ] { Ideology }
 ???? Is possible to exist a society with these attributes 
 ????? How these attributes confront with reality 
 ::: common ownership of means of production 
-???? What is the concept of 'means of production' 
+???? What is the concept of means of production
 ???? What can be considered a mean of production 
 ????? Owning a property, or owning a financial stock is considered ownership of means of production
 ??? What is the strategy to achieve the communism 
@@ -41,6 +43,15 @@ Socratic [ Communism ] { Ideology }
 ?? How materialistic dialetics influences the communist ideology 
 .
 ? What is the relation between marxism and other academical fields like mathematics and science 
+.
+? What is a mean of production 
+?? Can a tool be considered a mean of production 
+??? Can a tool be borrowed 
+?? Can a mean of production produce other means of production 
+>> A mean of production requires work on itself, it evolves with labor and investment to upgrade his performance
+??? Does the communism-marxism account for investment, risk-management decisions, and intellectual decisions invested on the mean of production itself 
+>> Not every society morality see the common ownership, the public things, in the same care as for private things
+??? How communism see this morality issue on common ownership of means of production, may a factory evolves better with a private ownership than a commonly owned factory 
 
 // ================================================================================================
 // Anarcho-Capitalism
