@@ -1,0 +1,152 @@
+/// BEGIN
+
+// ================================================================================================
+// Virtues 
+
+:= A(~X~)B // X is between the concepts of A and B
+.
+[ Virtues ]
+Virtue { Values }
+Virtue ~ Behaviour ~ Action
+Excess(~Virtue~)Deficiency { Aristotle }
+Virtue X Vice { Aristotle }
+? What is the definition of virtue 
+?? Virtue X Vice 
+? Can virtue be defined as a guidance to the moral value of behaviour 
+? What kinds of virtues exists 
+?? What are cardinal virtues 
+::: Prudence, Justice, Fortitude, Temperance
+?? What are aristotles 12 moral virtues 
+??? What is virtue and vice on aristotle perspective 
+??? What are the moral virtues 
+??? What are the intellectual virtues 
+??? What are theleological virtues 
+?? What are the intellectual virtues by aristotle
+
+// ================================================================================================
+// Sins 
+
+:= Main % Support // Natural Order Dialectical Basis 
+:= Support ~% Main // Inversion of Natural Order 
+:= Object/Relation { Context } // Context Operator
+:= Object/Concept < Dialectical Projection * Dialectical Basis // Projection of a Concept/Object 
+:= {A,B,C,D} // Objects from Same Context 
+:= A ~ B // Relation 
+:= A ~ B { C } // Relation inside context 
+((Self)Imagination)Reality // Vertical Consciousness Trialetics
+(Emotion,Intellect,Will) // Horizontal Consciousness Trialetics
+:= A X B // Hegelian contraposition dialetics, A compared to B, distinguished, confronted
+.
+7(+1) Capital Sins:
+1. Wrath ~ Destruction ~ Chaos 
+2. Glutonny ~ Compulsion towards survival instincts
+3. Lust ~ Compulsion towards reproductive instincts
+4. Vanity ~ (Physical Value ~% Spiritual Value)
+5. Envy ~ (Self Deserves Things ~% Other Deserves Things) { Unfairness, Comparison }
+6. Pride ~ (Self ~% Others) 
+7. Sloth ~ Denial of his duties by prediction of labour.
+8. Omission ~ Knowing how to without help, denial of what should be done.
+.
+Cycle of Perversion ~ ( (Evidence + Logic) X Spiritual )
+Cycle of Reclusion ~ ( (Logic + Intuition) X Reality )
+Cycle of Ignorance ~ ( (Volition + Emotion) X Truth )
+Perversion ~ (Glutonny,Lust)
+Reclusion ~ (Sloth,Omission)
+Ignorance ~ (((Pride)Vanity)Envy)Wrath
+.
+Glutonny,Lust { (Mind % Body), + Volition }
+Sloth,Omission { (Mind % Body), - Volition }
+(Sloth,Omission) X (Glutonny,Lust) { Animal/Body }
+(Sloth,Omission) ~ (Self,Other)
+(Lust,Glutonny) ~ (Reproduction,Survival) ~ (Other,Self)
+(Lust,Sloth,Glutonny)Omission { Animal/Body, (Emotion,Intellect,Volition), Horizontal }
+.
+((Pride)Vanity)Envy ~ ((Self)Valuations)Others { Emotion ~% Intellect }
+Wrath { Emotion ~% Reason }
+(((Pride)Vanity)Envy)Wrath
+Pride)Vanity)Envy)Wrath { Spiritual/Mind, Self)Mind)Action, Vertical }
+.
+1. Discipline X Horizontal Sins 
+2. Charity X Omission 
+3. Submitting Self to Shame/Humiliation without feeling Ashamed/Humiliated X (Pride)Vanity 
+4. Giving things you want to others X (Vanity)Envy 
+5. Wisdom(Intellect) X Wrath 
+
+// ================================================================================================
+// Justice
+
+'Justice is the only expression of love towards true evil. Mercy only serves who show signs of redemption.'
+
+[ Justice ] 
+Justice ~ Judge ~ Intellect
+Justice ~ (Intention,Awareness,Act) x (Ofender,Victim,Judge)
+'Justice depends on the truth about the judgment, or the awareness of the judge.'
+Ignorant Person := 'one that dont preserve intellectual virtues and so cant be fully aware of things'
+? Can an ignorant person be a good judge 
+Justice ~ Balance ~ Equilibrium
+1. Positive Justice := 'justice that favors the criminal'
+2. Negative Justice := 'justice that punishes the criminal'
+'Either a positive of negative justice is considered bad on misjudgement, because you cant give a favor to one without denying justice for another, and if you punishes an innocent, then that act is bad.'
+? Can justice define good and evil 
+1. Lawful Path := 'justice, specially for the evil'
+2. Chaotic Path := 'no rules'
+3. Gray Path := 'justice for good persons and no rules for the evil'
+:: Lawful person seems imediately good, Chaotic person seems imediately evil, Gray person seems that his goodness is circunstancial.
+'Even on lawful path, one cant be fully aware, so being lawful cant prevent being good all the time, yet is more likely that a lawful person be good if he preserves intellectual virtues or not engage on judgement directly.'
+Gray Path ~ (Intellectual Virtues,Awareness,Truth)
+'The gray path being good or evil is strongly dependent on his intellectual virtues, his awareness of the situation and the truth about his judgements.'
+? When, someone following the gray path, can be considered good and can be considered evil 
+?? A gray person, being ignorant, can be considered good 
+?? A gray person, aware of incapacity to judge in a specific case, even following all intellectual virtues except on this case, if decides to do intentional harm/prejudice/injustice to a person which he judges as evil, can be considered good 
+1. Gray/Evil Strategy := 'Good or justice only to allies or if advantageous. Injustice to enemies.'
+2. Neutral Lawful Strategy := 'Justice for everyone.'
+3. Good Lawful Strategy := 'Good to whom is good and to whom is fair. Justice for the evil.'
+? Neutral Lawful X Gray/Evil 
+? Good Lawful X Gray/Evil 
+
+/// END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

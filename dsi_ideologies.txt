@@ -41,7 +41,6 @@ Socratic [ Communism ] { Ideology }
 :::: The key for evolution is inside the inner contradictions 
 ? How hegelian dialetics contributed to marxism 
 ?? How materialistic dialetics influences the communist ideology 
-.
 ? What is the relation between marxism and other academical fields like mathematics and science 
 .
 ? What is a mean of production 
@@ -91,6 +90,49 @@ Socratic [ Anarcho-Capitalism ] { Ideology }
 ::: Relies on market incentives to prevent a monopoly, yet markets naturally seek consolidation when network effects are high.
 ?? Immutable Constitutional Guarantee Paradox
 ::: Relies on the state to enforce constitutional limits against itself.
+
+// ================================================================================================
+// Economics
+
+[ Keynesianism ] { Economics }
+? What is keynesianism 
+:: 1. Aggregate Demand as Primary Driver of Economy
+:: 2. Government should actively stabilize the aggregate demand 
+?? What ideology comes before 
+??? What is "Say's law"
+???? Sticky Prices X Self-Correcting Property { Free-Market }
+???? Ineffective free-market could (generate sticky prices)/(inhibit self-correction property)
+?? What is aggregate demand 
+??? How aggregate demand is composed
+:::: Consumption + Investment + Government Spending + Net Exports
+??? Aggregate Demand X Wealth Accumulation 
+???? Both are indicators of a healthy economy, can be said that high aggregate demand without wealth accumulation is a sign of something off 
+????? What is debt-fueled consumption and what is the critique 
+?? Claim of keynesianism about recession 
+?? What is counter-cyclical theory 
+??? what is budget deficit 
+??? Isnt cutting taxes and increasing government spending something mutually defended by other economical schools 
+?? What ideology comes after and what they say about keynesianism 
+
+[ Social-Developmentalism ] { Economics }
+? What is the economic theory of social-developmentalism 
+?? What are its main theses 
+::: Economic Growth Through the Expansion of Mass Consumption.
+;;;; Mass Consumption Does Not Increase Economic Complexity. It is a direct stimulus for greater consumption of what already exists.
+;;;; Focus on Mass Consumption Rather Than Wealth Accumulation. It does not stimulate the increase in the capacity to allocate resources toward investment (which is what can increase economic complexity).
+?? What are the main criticisms 
+??? Analogy of Social-Developmentalism to a Perpetual-Motion Machine 
+??? Analogy to Cancerous Economic Growth 
+? How is the model applied in the current Brazilian government 
+.
+Mass Consumption > Economical Growth > Higher Taxes Revenue > Wealthfare State Policies > Mass Consumption 
+[ Mass Consumption Induction ]
+1. Raising Minimum Wage > Mass Consumption 
+2. Progressive Taxes > Redistribution of Wealth > Mass Consumption 
+3. Subsidized Consumer Credit > Mass Consumption 
+[ Productivity Induction ]
+1. Infrastructure > Economical Growth 
+2. Productivity Credit > Economical Growth 
 
 /// END 
 
