@@ -58,10 +58,36 @@ Definition < (Name, Properties) ~ (External Form, Internal Content)
 ?? Nihilism & Belief
 ??? How does the threat of existential nihilism distort or motivate personal belief in God
 
+// Socratic Notation 
+? A question 
+?? A subquestion
+::: A possible answer for the subquestion 
+:: A possible answer
+;;; An adversarial statement 
+> An hypothesis 
+
 Socratic [ Consequences of Inexistence of God ] { Monotheist God }
-? Inexistence of God ~ Inexistence of Goodness Standart 
-:: The inexistence of God may imply on a volatile definition of goodness, as something useful for preservation purposes, but not really a true spiritual sensation.
-??? Is possible to 
+? Philosophical consequences(possibilities) of the inexistence of God
+:: Inexistence of Absolute Goodness Standart: as something not only advantageous/justified to follow on a particular iteration of real world, but for any possible iteration
+::: The inexistence of God may imply on a volatile definition of goodness, as something useful for preservation purposes, but not really a true spiritual sensation.    
+;;; Reincarnation and karma on spiritualistic religions/budhism may justify for any possible iteration of being 
+;;; One can define goodness through utilitarian perspective as something which maximize the well-being of a community, and so maximize good outcomes and evil as something that could lead eventually to a bad outcome 
+???? What about an evil that gives to someone advantage without any chance of being discovered 
+;;;; Grounding on probability may not justify why one should follow 
+::: Inexistence of a Clear Purpose for Mankind, which could be finding and following this absolute goodness standart 
+
+?? Inexistence of God ~ Inexistence of Absolute Goodness Standart 
+::: The inexistence of God may imply on a volatile definition of goodness, as something useful for preservation purposes, but not really a true spiritual sensation.
+???? Is possible to have an absolute goodness standart while not assuming the existence of God 
+::::: Spiritualism, Budhism
+?????? Is possible to have an absolute goodness standart while not assuming anything sobrenatural 
+::::::: Consequentialism (being evil will eventually gives an evil outcome)
+>>>>>>> Is possible to have an absolute goodness standart while not assuming anything sobrenatural 
+???????? What about an evil that gives to someone advantage without any chance of being discovered 
+?? Inexistence of God ~ Inexistence of a Purpose for Mankind 
+::: If someone says that God wants a pacific human society, yet if God didnt exists, may someone argues that it is impossible and unnatural, one should create societies prepared for war, invasion and to invade in order to gather resources for themselves, its how nature works when reaching the equilibrium
+
+(? Is the definition an absolute standart,? Why one should follow that standart) { Goodness }
 
 { // [ Theism X Atheism ] { Monotheist God } 
 ? Does God exist 
