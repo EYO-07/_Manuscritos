@@ -63,4 +63,14 @@ A >> B // Emergence of B from A
 ... Paragraph Snippets 
 }
 
+>? X // iteration for the question X, useful to transform a complex question in a simpler one with same value
+
+// Socratic Notation 
+? A question 
+?? A subquestion
+::: A possible answer for the subquestion 
+:: A possible answer
+;;; An adversarial statement 
+> An hypothesis 
+
 /// END
