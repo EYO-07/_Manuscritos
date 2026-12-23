@@ -1,0 +1,94 @@
+/// BEGIN 
+
+// ===============================================================================================
+// Method
+
+// Socratic Notation 
+? A question 
+?? A subquestion
+::: A possible answer for the subquestion 
+:: A possible answer
+;;; An adversarial statement 
+> An hypothesis 
+
+// Logical Semiformalism
+"Logical Semiformalism is a way to represent statements without codifying everything to formal logic. It mix the natural language and notation to highlight components or express operators."
+1. statement { context }
+2. [object]<phrase relation>[object]
+3. ((modal operator/modifier))[statement/object] 
+4. -operator- 
+5. [object1,object2] // Array/Vetorial statement
+6. [object1/object2] // Vetorial logical disjunction
+6. < something about * and possibly about * > [X] [Y] // * argument position
+
+Socratic [ Research/Studying History ]
+> Human history could extend beyond the average human lifetime
+?? Common historical interests 
+::: History guided by technological interest 
+???? What common questions on history of technology 
+::::: Impact of a specific technology
+::::: <How was the * of a *> [Adoption,Adaption,Resistance] [Specific Technology] {Society of Interest}
+::: History guided by scientific interest
+???? What common questions on history of science of academic field 
+::: History guided by politic interest
+???? What common questions on history of politics 
+::: History guided by religion interest 
+???? What common questions on history of religion 
+::: History guided by warfare interest 
+???? What common questions on history of warfare 
+::: History guided by art and culture 
+? Importance of dates on historical study/research 
+:: The ordering property of numbers make it easier to insert an historical event over a historical context or be compared to related parallel events. So questions about induction/impact/influence can be made over different historical documentations and analysis.
+>> Historicians often model qualitative structures to help contextualize historical events by creating named periods of time, so one can insert an historical event on a period and perform contextual inquiries
+??? Is there a guideline of how it should be done 
+??? How important is the periodization when studying history 
+:::: Periodization is a modelling tool to improve [inquiries induced by context], it simplifies the process for a human mind 
+????? How reasoning artifacts could emerge from periodization 
+:::::: Boundary cliff effects. The boundary is treated as a real discontinuity
+:::::: Coincidence X Causality
+
+Production, Political/Social Structure, Geopolitics 
+
+/// END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
