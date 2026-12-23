@@ -17,9 +17,10 @@
 2. [object]<phrase relation>[object]
 3. ((modal operator/modifier))[statement/object] 
 4. -operator- 
-5. [object1,object2] // Array/Vetorial statement
-6. [object1/object2] // Vetorial logical disjunction
-6. < something about * and possibly about * > [X] [Y] // * argument position
+5. -operator> // assymetric operator 
+6. [object1,object2] // Array/Vetorial statement
+7. [object1/object2] // Vetorial logical disjunction
+8. < something about * and possibly about * > [X] [Y] // * argument position
 
 Socratic [ Research/Studying History ]
 > Human history could extend beyond the average human lifetime
@@ -30,12 +31,16 @@ Socratic [ Research/Studying History ]
 ::::: <How was the * of a *> [Adoption,Adaption,Resistance] [Specific Technology] {Society of Interest}
 ::: History guided by scientific interest
 ???? What common questions on history of science of academic field 
+::::: Shift between scientific paradigms
 ::: History guided by politic interest
 ???? What common questions on history of politics 
+::::: What drived social/political changes 
 ::: History guided by religion interest 
 ???? What common questions on history of religion 
 ::: History guided by warfare interest 
 ???? What common questions on history of warfare 
+::::: How a warfare invention influenced warfare paradigms 
+::::: How warfare paradigms evolved 
 ::: History guided by art and culture 
 ? Importance of dates on historical study/research 
 :: The ordering property of numbers make it easier to insert an historical event over a historical context or be compared to related parallel events. So questions about induction/impact/influence can be made over different historical documentations and analysis.
@@ -46,8 +51,17 @@ Socratic [ Research/Studying History ]
 ????? How reasoning artifacts could emerge from periodization 
 :::::: Boundary cliff effects. The boundary is treated as a real discontinuity
 :::::: Coincidence X Causality
-
-Production, Political/Social Structure, Geopolitics 
+:::::: Teleology, Homogenization, Presentism
+> Events orbits other Events by Causality/Impact/Influence 
+:: Technology -Causality/Impact/Influence> [Productive Organization/Warfare Organization] -Causality/Impact/Influence> [Political/Social Organization]
+:: Culture -Causality/Impact/Influence> Beliefs -Causality/Impact/Influence> [Political/Social Organization]
+?? So there are events worth to be highlighted over others 
+?? Its worth to document history over those event relations as a form of structuring the discussion 
+::: Chronicle X Historiography 
+? Importance/Interest on studying history 
+:: Inferential Importance/Interest
+::: Inducing a general statement which can be used for predictions 
+::: Grounding an argument by historical events 
 
 /// END
 
