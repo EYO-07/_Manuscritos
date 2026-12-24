@@ -5,13 +5,13 @@
 Socratic [ Consciousness ] 
 ? What is the phenomenon of consciousness 
 ?? How one can describe/define consciousness
-?? Consciousness ~ Intellectual, Awareness 
+?? Consciousness ~ Intellectual Awareness 
 ?? Consciousness ~ Feel/Sensation, Emotion 
 ??? Is possible to explain the phenomenon of sensation without assuming that the other knew what sensation is 
-:::: [Frank Jackson s Knowledge Argument (Mary’s Room)] You can understand everything about how our brain physiology works in order to perceive the color "red", yet on the first time you see the color "red", you feel something new.
+:::: Frank Jackson s Knowledge Argument (Mary’s Room)
 ?? Consciousness ~ Agency, Free Will 
 // Object < Structure Model Projection
-Consciousness < (Feel,Awareness,Free Will) ~ (Emotion,Intellect,Will) 
+Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,Intellect,Will) 
 ? How the phenomenon of consciousness is produced 
 ?? If the underlying physiology of brain was completely deterministic, is still possible to have consciousness 
 ??? Is possible to have free will on a completely deterministic physiology 
@@ -51,6 +51,19 @@ Agency ~ Choice(Desires>Desire)
 'Agency is choosing to pursue a desire from many other desires.'
 ? What is dissociation 
 :: Feel of not having authentic agency 
+
+Desires < (Necessity,Intuition,Compulsion)
+Necessity : things that one know(believe to know) its important/necessary to do {present moment}
+Intuition : things that one believe its important, yet not fully understand why {present moment}
+Compulsion : things that one is compelled from net result of instincts, but not believe or know(believe to know) is not important/necessary to do {present moment}
+<* is distant from * and closer to *> [compulsion] [self] [instincts]
+[necessity] <is closer to> [intellect/body mind]
+[intuition] <is closer to> [sensation/spiritual mind]
+(Main % Support)[Objective] // Natural Order Dialetics
+(Necessity % (Intuition/Compulsion))[Physical Life]
+(Intuition % Compulsion)[Spiritual Life]
+( Necessity % (Intuition % Compulsion)[Spiritual Life] )[Physical Life]
+(Physical % Spiritual)[Life]
 
 /// END 
 
