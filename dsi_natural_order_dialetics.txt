@@ -4,56 +4,62 @@ Socratic [ Dialectical Modelling ]
 ? What is a dialectical basis 
 :: A conceptual model structure used to understand other concepts by component decomposition 
 :: An abstract metaphysical model 
+;;; As a metaphysical model, it assert things to the target concept, but as a modelling tool, it dont justify it, so it must be used with caution 
 :: Concept similar to linear algebra vectorial basis 
 ?? Dialectical basis ~ Analogy
 ??? What is an analogy 
-:::: An intellectual procedure to understand easily a concept through another entity by assuming the underlying phenomena shares common mechanics 
+:::: An intellectual procedure to understand a concept through another entity by assuming the underlying phenomena shares common mechanics 
 ;;;;; Analogy explain things but dont justify it 
 ::: A dialectical basis is similar to an analogy, however, the dialectical basis is an abstract model, in general analogies works better comparing abstract with concrete entities, as the concrete entity is easier to understand 
-?? Dialectical basis ~ Isomorphism
-??? What is an isomorphism 
-:::: Two entities are isomorphic if they share a common structure/form 
-::: The dialectical basis is a common abstract structure used to perform comparison with other concepts by means of isomorphism
+?? Dialectical basis ~ Homomorphism/Isomorphism
+??? What is an homomorphism
+:::: Two entities are homomorphic if they share a common structure/form 
+::: The dialectical basis is a common abstract structure used to perform comparison with other concepts by means of homomorphism
 ? What is a dialectical projection 
-:: Is the procedure to understand a concept decomposing it with components isomorphic to a dialectical basis 
-:= Object/Concept < Dialectical Projection * Dialectical Basis // Projection of a Concept/Object 
+:: Is the procedure to understand a concept decomposing it with components homomorphic to a dialectical basis 
+? What is a dialectical induction 
+:: A semiformal reasoning using dialectical projections connected by constructive induction (natural induction)
+..
+Object/Concept < Dialectical Projection * Dialectical Basis // Projection of a Concept/Object 
 
 := Main % Support // Natural Order Dialectical Basis 
 := Support ~% Main // Conflictuous Inversion of Natural Order 
-:= (Main % Support)[Objective] // Improved Basis to account for Natural Inversions 
 := Structure >> Emergence // Emergence of an entity or relation through a structure dynamics
-:= Object/Relation { Context } // Context Operator
-
-:= {A,B,C,D} // Objects from Same Context 
-:= A ~ B // Relation 
-:= A ~ B { C } // Relation inside context 
-.
-(Main % Support) >> Stable Relation 
-:: Stability ~ Existence 
-:: {Stability,Instability,Existence}
-:: (Stability % Instability) >> Existence
-:: {Chaos,Order,Equilibrium}
-:: (Chaos,Equilibrium,Order) ~ (Instability,Existence,Stability) { Trialetics }
-.. Natural Order of Evolution := (Order % Chaos)
-:: (Chaos ~% Order) >> Instability
-:: (Chaos X Order) >> Destruction
-:: (Order % -) >> Static 
-.. Demiurge Archetype Trialetics := (Destruction,Instability,Static) 
-(Order % Chaos) >> Equilibrium 
-:: (Chaos,Equilibrium,Order) ~ (Emotion,Intellect,Volition)
-:: Consciousness < (Emotion,Intellect,Volition) * (Perception,Processing,Response)
-:: (Volition % Emotion) >> Intellect { Animal >> Rational Being }
-.. Gods Archetype Trialetics := (Chaos,Equilibrium,Order)
-:: Inversion := (Support ~% Main)
-:: Degeneration := (Main % -)
-:: Conflict := (Support X Main)
-.. (Conflict,Inversion,Degeneration) ~ (Destruction,Instability,Static)
+:= (Main % Support)[Objective] // Improved Basis to account for Natural Inversions 
 
 (Main % Support) >> Objective
 (Main % Support)[Objective]
-(Order % Chaos)[Existence]
-(Chaos % Order)[Change]
-(Existence % Change)[Stable Evolution]
+(Order % Chaos)[Existence] // Natural Order 
+(Chaos % Order)[Change] // Natural Inversion 
+(Existence % Change)[Natural Evolution] // Natural Order % Natural Inversion 
+(Chaos ~% Order) >> Instability
+(Chaos ~% Order)[Destruction/Conflict] // Demonic Problem, Conflictuous Inversion of Natural Order  
+(Support ~% Main)
+(Order % -) >> Static 
+(Order % -)[Stagnation] // Demiurgic Problem, stagnation caused by absence of chaos 
+(Main % -)
+Conflictuous Inversion := (Support ~% Main)
+Degeneration := (Main % -)
+"Natural Order Dialectics Archetypes." The Natural Order Dialectics using the concepts of order and chaos induce(yet not prove it) two kinds of Evil Archetypes, the Demoniac Evil, which leads to instability and destruction and the Demiurgic Evil, which leads to stagnation. Natural Order Dialectics could be used to assert the correct assymetric relationship while asserting how it could be wrong. 
+    
+:= Object/Relation { Context } // Context Operator
+:= {A,B,C,D} // Objects from Same Context 
+:= A ~ B // Relation 
+:= A ~ B { C } // Relation inside context 
+
+{Stability,Instability,Existence}
+Stability ~ Existence 
+(Stability % Instability) >> Existence
+{Chaos,Order,Equilibrium}
+(Chaos,Equilibrium,Order) ~ (Instability,Existence,Stability)
+(Order % Chaos) >> Equilibrium 
+(Chaos,Equilibrium,Order) ~ (Emotion,Intellect,Volition)
+Consciousness < (Emotion,Intellect,Volition) * (Perception,Processing,Response)
+(Volition,Emotion) >> Intellect { Animal >> Rational Being }
+( Intellect % (Volition,Emotion) )[Rational Being]
+(Volition % Emotion)[Active Desires] // Want to act 
+(Emotion % Volition)[Passive Desires] // Want to feel 
+"Natural Order between Volition and Emotion." May not exist a correct order, if the main posture is volitional it can be stated that a particular person has an active posture, while if the main posture is emotional, it can be stated that a person has a passive posture. May one go further and state that a masculine posture has tendency over active personality, and a feminine posture has tendency over passive personality.
 
 /// END 
 
