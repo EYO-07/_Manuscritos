@@ -73,8 +73,9 @@ Compulsion : things that one is compelled from net result of instincts, but not 
 
 Possible Axioms:
 1. Consciousness is an emergent phenomena which orbits Emotion, Intellect and Volition, those not been just containers, but directions/attractors to the consciousness entity.
-2. Intellect is the hardcoded part, due to neural network. 
-3. Emotion and Volition shares his transcendence significance by authentic chaos.
+2. There is a Hard-Intellect, the hardcoded part of intellect due to neural network physiology, and there is the Soft-Intellect, the Human Intellect which Volition and Emotion cannot be dissociated, we feel that we understand and we exerces volition on imagination.
+"AI LLMs can reproduce the Hard-Intellect, however been able to reproduce Soft-Intellect seems to be an open question. How to reproduce authentic consciousness?"
+3. Emotion and Volition shares his transcendence significance by authentic chaos. As the life itself, the Consciousness shares the emergence from the combination of Deterministic and Chaotic processes.
 4. We have certain that emotion is an authentic consciousness phenomena (we feel sensations).
 Possible Problems:
 ? how to analytically prove that free-will is authentic
@@ -82,10 +83,10 @@ Possible Problems:
 ? Did we authentically choose because we authentically feel we are choosing it 
 "May the insurgence of Emotion and Volition are coupled together, one cannot be authentic without another."
 ? Feeling is not just emotion, because we compare past experiences, so its coupled with memory and somehow with intellect (yet intellect seems more dependent over imagination, the control of what we think)
-"May the insurgence of Emotion be related to the insurgence of volition over what we compare over past experiences and the experiences we are feeling on the moment."
+"May the insurgence of Emotion be related to the insurgence of Volition on what we compare over past experiences and the experiences we are feeling on the moment."
 
 Problem [ of Free-Will ] 
-// This is not a formal proof, note that observers, choosing, authentic, priviledged, there are many definitions and modifiers that are difficult to formalize. So this is just an informal reasoning which tries to ground itself on logic form. 
+// This is not a formal proof, note that observers, choosing, authentic, priviledged, there are many definitions and modifiers that are difficult to formalize. So this is just an informal reasoning which tries to ground itself on logical form. 
 ? If we are authentic observers then we have authentic free-will 
 :: Suppose not, so we dont have authentic free-will, yet we are authentic observers 
 :: If we dont have authentic free-will then we just observe our choices as priviledged observer
