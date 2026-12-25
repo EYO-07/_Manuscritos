@@ -77,7 +77,12 @@ Possible Axioms:
 3. Emotion and Volition shares his transcendence significance by authentic chaos.
 4. We have certain that emotion is an authentic consciousness phenomena (we feel sensations).
 Possible Problems:
-1. Problem of Free-Will : how to prove that free-will is authentic?
+? how to analytically prove that free-will is authentic
+? Did we begin to authentically feel because we begin to authentically choose
+? Did we authentically choose because we authentically feel we are choosing it 
+"May the insurgence of Emotion and Volition are coupled together, one cannot be authentic without another."
+? Feeling is not just emotion, because we compare past experiences, so its coupled with memory and somehow with intellect (yet intellect seems more dependent over imagination, the control of what we think)
+"May the insurgence of Emotion be related to the insurgence of volition over what we compare over past experiences and the experiences we are feeling on the moment."
 
 Problem [ of Free-Will ] 
 // This is not a formal proof, note that observers, choosing, authentic, priviledged, there are many definitions and modifiers that are difficult to formalize. So this is just an informal reasoning which tries to ground itself on logic form. 
@@ -90,7 +95,7 @@ Problem [ of Free-Will ]
 :: :: As we dont have authentic free-will/volition then choosing what to attend is not authentic 
 :: ..
 :: As choosing what to give attention is not authentic then neither observing is 
-:: 0 (Absurdity)
+:: ~0 (Inconsistency/~Absurdity)
 ..
 "Coupling the free-will to observation is a way to ground it to what we have certain, as observation is closer to sensation/emotion."
 
