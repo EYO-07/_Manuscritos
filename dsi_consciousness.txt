@@ -34,8 +34,14 @@ Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,
 ????? Can we watch as an effective observer without choosing where to look or where to pay attention 
 :::::: Something else triggers our attention, like a external sound 
 ??????? How about the self-interest, we want to feel or to understand something 
+:: About consciousness, the intellectual consciousness seems the less troublesome, the volitional consciousness seems the most difficult to assert and the emotional consciousness is only troublesome to assert for others.
+::: Emotion (1,0) ~ (Self,Other)
+::: Volition (0,0) ~ (Self,Other)
+::: Intellect (1,1) ~ (Self,Other)
+::: (Did we have free will?, Did other feel and feel the same as me?)
+"Intellect seems to be a hardcoded part of consciousness, can be reproduced even on pure deterministic environments (AIs,LLMs), while Emotion and Volition shares the necessity for something else other than just physiology. May require authentic chaos to account for free-will and true feel sensation. May Emotion and Volition be coupled together, Volition requires feeling control and desires and Emotion requires the choice over attention."
 ? What is dissociation 
-:: Feel of not having authentic free-will 
+?? Feel of not having authentic free-will 
 
 Socratic [ Agency ] { Consciousness }
 ? How agency works 
@@ -50,7 +56,7 @@ Choice ~ (Chaos>Order)
 Agency ~ Choice(Desires>Desire)
 'Agency is choosing to pursue a desire from many other desires.'
 ? What is dissociation 
-:: Feel of not having authentic agency 
+?? Feel of not having authentic free-will 
 
 Desires < (Necessity,Intuition,Compulsion)
 Necessity : things that one know(believe to know) its important/necessary to do {present moment}
@@ -64,6 +70,29 @@ Compulsion : things that one is compelled from net result of instincts, but not 
 (Intuition % Compulsion)[Spiritual Life]
 ( Necessity % (Intuition % Compulsion)[Spiritual Life] )[Physical Life]
 (Physical % Spiritual)[Life]
+
+Possible Axioms:
+1. Consciousness is an emergent phenomena which orbits Emotion, Intellect and Volition, those not been just containers, but directions/attractors to the consciousness entity.
+2. Intellect is the hardcoded part, due to neural network. 
+3. Emotion and Volition shares his transcendence significance by authentic chaos.
+4. We have certain that emotion is an authentic consciousness phenomena (we feel sensations).
+Possible Problems:
+1. Problem of Free-Will : how to prove that free-will is authentic?
+
+Problem [ of Free-Will ] 
+// This is not a formal proof, note that observers, choosing, authentic, priviledged, there are many definitions and modifiers that are difficult to formalize. So this is just an informal reasoning which tries to ground itself on logic form. 
+? If we are authentic observers then we have authentic free-will 
+:: Suppose not, so we dont have authentic free-will, yet we are authentic observers 
+:: If we dont have authentic free-will then we just observe our choices as priviledged observer
+:: An observer can choose what to give attention 
+:: ? Choosing what to give attention while observing is not authentic 
+:: :: Choosing is a volitional act 
+:: :: As we dont have authentic free-will/volition then choosing what to attend is not authentic 
+:: ..
+:: As choosing what to give attention is not authentic then neither observing is 
+:: 0 (Absurdity)
+..
+"Coupling the free-will to observation is a way to ground it to what we have certain, as observation is closer to sensation/emotion."
 
 /// END 
 
