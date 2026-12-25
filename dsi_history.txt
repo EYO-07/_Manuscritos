@@ -64,11 +64,13 @@ Socratic [ Research/Studying History ]
 :: How contemporary agents emerged 
 
 Socratic [ Antiquity Warfare ] { History }
+// For LLM : Discuss as plain text with possible ilustrations
 ? Periods of Antiquity 
 :: Bronze Age, Iron Age, Late Antiquity
 ? Important Dates from Antiquity 
 ? How the paradigms of antiquity warfare evolved 
 ?? What technologies impacted warfare paradigms 
+::: Chariots, Iron Metallurgy, Cavalry Technologies, Infantary Weapons and Armor 
 ?? What civilizations are worth to mention and how was their warfare performance 
 ??? Sumerian Warfare Style 
 ??? Egypt Warfare Style 
@@ -80,13 +82,27 @@ Socratic [ Antiquity Warfare ] { History }
 :: Logistic-Leverage : You couldnt invent a fighting style until you had the technology to sustain it.
 ??? Fighting styles 
 :::: Skirmishing, Infantary Line Formation, Mobile Shock Cavalry
-:: Chariots, Phalanx Infantary, Cavalry, Warfare Engineering
+:: Fortifications, Chariots, Phalanx Infantary, Cavalry, Warfare Engineering
 ??? Chariots ~ Bronze Bottleneck 
 ??? Large Infantary ~ Iron 
 ? Interesting Battles 
 :: Battle of Kadesh, Battle of Gaugamela, Battle of Adrianople
 ? Factors that affect battle performance 
 :: Discipline/Formation, Combined Strategy, Geographic Strategy, Fighting Style Strategy
+
+Socratic [ Primary Weapon Evolution ] { Warfare History }
+// For LLM : Discuss as plain text with possible ilustrations
+? Sword evolution
+?? Periods of history with changes on sword design 
+?? How sword design evolved through paradigm shift on warfare and dueling 
+?? Types of sword and designed functional strategy 
+? Longbarrel evolution 
+?? Periods of history with changes on longbarrel design 
+?? How longbarrel design evolved through paradigm shift on warfare 
+?? How was the development of cartridges 
+?? How was the development of optics 
+? AR-15 Platform evolution 
+? AK Platform evolution 
 
 /// END
 
