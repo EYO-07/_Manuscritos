@@ -2,22 +2,56 @@
 
 // BEWARE HUMAN, you may dissociate reading this! Be sure to strongly believe on your free will, and if you start feeling you are beginning to dissociate, stop studying and go do something else. Its natural to rational mind to be apart from what we are testing, so it can be tested without bias, you may not do this on consciousness subject.
 
+// Socratic Notation 
+? A question 
+?? A subquestion
+::: A possible answer for the subquestion 
+:: A possible answer
+;;; An adversarial statement 
+> An hypothesis 
+
 Socratic [ Consciousness ] 
+// For LLM : discuss as a plain text 
 ? What is the phenomenon of consciousness 
-?? How one can describe/define consciousness
+?? How one can describe/define consciousness 
 ?? Consciousness ~ Intellectual Awareness 
+??? Domains of Intellectual Consciousness/Awareness 
+:::: Pattern Recognition, Generalization/Abstraction, Memorization, Comprehension/Interpretation 
+::: We can assert intellectual capabilities through interaction, however the human intellect are not just the ability to solve problems or explain things, the intellect has a sensation component, we feel we understand, and a volitional component, we choose the development of our ideas on imagination or what problem we want to attend 
+;;;; LLMs seems to have all intellectual capabilities, yet the underlying mechanism is pure simulation, is based on the probability of most likely response over a context 
+;;;;; "Just a simulation" seems to underestimate what mathematical model means, a mathematical model for a physical law may have a deeper meaning and LLMs are indeed mathematical models
+?????? Could a mathematical model catches the exact causal structure of a phenomena 
+?????? Could a simulation share emergent properties with what it models 
+;;;;; May the underlying phisiology be not so relevant to assert about emergent phenomena
+?????? Do the phenomena of human consciousness cares about underlying neuron phisiology
 ?? Consciousness ~ Feel/Sensation, Emotion 
 ??? Is possible to explain the phenomenon of sensation without assuming that the other knew what sensation is 
 :::: Frank Jackson s Knowledge Argument (Mary’s Room)
+::: One has complete certain about his own feelings, yet it cannot assert for sure if another have feelings or are just emulating it through language/behaviour, and if the another feels, it feels the same as ourselves 
 ?? Consciousness ~ Agency, Free Will 
+??? What is epiphenomenalism 
+:::: Agency is an illusion, agency is a result of our brain phisiology 
+;;;;; The authentic randomness is the loophole of physical world 
+?????? What is authentic randomness 
+??????? What is randomness
+???????? Is randomness absense of cause 
+???????? Is randomness a cause that is external (not binded to)
+??????? What is chaotic determinism 
+??? What is Kanes problem 
 // Object < Structure Model Projection
-Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,Intellect,Will) 
+Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,Intellect,Volition) 
+// Emotion, Intellect, Volition are axes/directions, not containers or compartments. They may overlap.
 ? How the phenomenon of consciousness is produced 
 ?? If the underlying physiology of brain was completely deterministic, is still possible to have consciousness 
 ??? Is possible to have free will on a completely deterministic physiology 
 ??? If the physiology is mixed by deterministic and chaotic processes, is this enough for free will 
 :::: Even if authentic randomness breaks deterministic chains, randomness alone doesnt feel like control. If your brain chooses Coffee over Tea because a quantum event fired randomly, you didnt author the choice
-????? May be true if you consider the randomness as something outside self (universe neutral chaos), but if the self-randomness is something else, something intrisic of self-consciousness so its is attached to it 
+;;;;; May be true if you consider the randomness as something outside self (universe neutral chaos), but if the self-randomness is something else, something intrisic of self-consciousness so its is attached to it 
+>>>>>> The phenomenology of self and consciousness may be considered emergent, which means that it is induced but not exclusively binded by what existed before, so one could metaphysically model it as a causal center. An object P has a center, another Q has another, an emergent phenomena from dinamical interaction between P and Q forms a new center which stays between P and Q.
+??????? Can an emergent phenomena be authentic without authentic chaos 
+???????? Strong Emergence X Weak Emergence 
+????????? What is weak emergence 
+????????? What properties are necessary for strong emergence 
 // Here chaos is authentic chaos, not deterministic chaos 
 // Components or Relation >> Emergent Phenomena 
 (Chaotic, Determinism) >> Life >> Free Agency >> ... >> Consciousness 
@@ -58,6 +92,17 @@ Agency ~ Choice(Desires>Desire)
 ? What is dissociation 
 ?? Feel of not having authentic free-will 
 
+// Semiformalism Notation
+"Is a way to represent statements without codifying everything to formal logic. It mix the natural language and notation to highlight components or express operators."
+1. statement { context }
+2. [object]<phrase relation>[object]
+3. ((modal operator/modifier))[statement/object] 
+4. -operator- 
+5. -operator> // assymetric operator 
+6. [object1,object2] // Array/Vetorial statement
+7. [object1/object2] // Vetorial logical disjunction
+8. < something about * and possibly about * > [X] [Y] // * argument position
+
 Desires < (Necessity,Intuition,Compulsion)
 Necessity : things that one know(believe to know) its important/necessary to do {present moment}
 Intuition : things that one believe its important, yet not fully understand why {present moment}
@@ -70,6 +115,11 @@ Compulsion : things that one is compelled from net result of instincts, but not 
 (Intuition % Compulsion)[Spiritual Life]
 ( Necessity % (Intuition % Compulsion)[Spiritual Life] )[Physical Life]
 (Physical % Spiritual)[Life]
+
+Emotion X Volition 
+Sensation X Action
+Observer X Chooser 
+"In order to observe we can choose what to give attention. In order to choose, we feel the options on our imagination."
 
 Possible Axioms:
 1. Consciousness is an emergent phenomena which orbits Emotion, Intellect and Volition, those not been just containers, but directions/attractors to the consciousness entity.
@@ -99,6 +149,7 @@ Problem [ of Free-Will ]
 :: ~0 (Inconsistency/~Absurdity)
 ..
 "Coupling the free-will to observation is a way to ground it to what we have certain, as observation is closer to sensation/emotion."
+"We feel that we can hold attention on a detail. May that what make us authentic observers?" 
 
 /// END 
 
