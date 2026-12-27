@@ -106,7 +106,9 @@ Agency ~ Choice(Desires>Desire)
 
 Desires < (Necessity,Intuition,Compulsion)
 Necessity : things that one know(believe to know) its important/necessary to do {present moment}
+Necessity ~ Intellect 
 Intuition : things that one believe its important, yet not fully understand why {present moment}
+Intuition ~ Emotion 
 Compulsion : things that one is compelled from net result of instincts, but not believe or know(believe to know) is not important/necessary to do {present moment}
 <* is distant from * and closer to *> [compulsion] [self] [instincts]
 [necessity] <is closer to> [intellect/body mind]
@@ -116,6 +118,11 @@ Compulsion : things that one is compelled from net result of instincts, but not 
 (Intuition % Compulsion)[Spiritual Life]
 ( Necessity % (Intuition % Compulsion)[Spiritual Life] )[Physical Life]
 (Physical % Spiritual)[Life]
+[self] <chooses between> [Necessity / Intuition / Compulsion] // Agency 
+? Can we choose not to choose, what inner contradictions arises from this question 
+:: If we stop choosing, we choose to not choose
+;;; Choosing not choose is still agency (null-agency)
+:: If we not choose, we choose the compulsion 
 
 Emotion X Volition 
 Sensation X Action
@@ -135,13 +142,18 @@ Possible Problems:
 "May the insurgence of Emotion and Volition are coupled together, one cannot be authentic without another."
 ? Feeling is not just emotion, because we compare past experiences, so its coupled with memory and somehow with intellect (yet intellect seems more dependent over imagination, the control of what we think)
 "May the insurgence of Emotion be related to the insurgence of Volition on what we compare over past experiences and the experiences we are feeling on the moment."
+[Emotion] <weights options in imagination for> [Volition]
+[Volition] <directs attention that amplifies/modulates> [Emotion]
 
 Problem [ of Free-Will ] 
 // This is not a formal proof, note that observers, choosing, authentic, priviledged, there are many definitions and modifiers that are difficult to formalize. So this is just an informal reasoning which tries to ground itself on logical form. 
+// The notation-structure of socratic and formal demonstration is overloaded, pay attention
 ? If we are authentic observers then we have authentic free-will 
+// Note: this is A=>B question, not is B question, we are assuming the premise (we are authentic observers) and investigating the inference A=>B
 :: Suppose not, so we dont have authentic free-will, yet we are authentic observers 
 :: If we dont have authentic free-will then we just observe our choices as priviledged observer
-:: An observer can choose what to give attention 
+:: An observer can (not necessarly all the time) choose what to give attention 
+// In order to be an authentic observer, we may be active observer, not just passive observer 
 :: ? Choosing what to give attention while observing is not authentic 
 :: :: Choosing is a volitional act 
 :: :: As we dont have authentic free-will/volition then choosing what to attend is not authentic 
@@ -151,6 +163,11 @@ Problem [ of Free-Will ]
 ..
 "Coupling the free-will to observation is a way to ground it to what we have certain, as observation is closer to sensation/emotion."
 "We feel that we can hold attention on a detail. May that what make us authentic observers?" 
+? If we have authentic free-will we are authentic observers
+:: Authentic free-will means we can choose what to attend, we are active observers, not only passive observers 
+:: Authentic free-will may impose some basic sensorial capability, we feel that we can choose, yet it not impose what kind of sensitivity, so it not implies the full capability of observation 
+??? The sensorial capabilities imposes how we feel the choosing process 
+:::: It may impose how our imagination works, which may change how we interact to our volition 
 
 /// END 
 
