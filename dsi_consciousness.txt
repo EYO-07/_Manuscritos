@@ -2,6 +2,17 @@
 
 // BEWARE HUMAN, you may dissociate reading this! Be sure to strongly believe on your free will, and if you start feeling you are beginning to dissociate, stop studying and go do something else. Its natural to rational mind to be apart from what we are testing, so it can be tested without bias, you may not do this on consciousness subject.
 
+// Semiformalism Notation
+"Is a way to represent statements without codifying everything to formal logic. It mix the natural language and notation to highlight components or express operators."
+1. statement { context }
+2. [object]<phrase relation>[object]
+3. ((modal operator/modifier))[statement/object] 
+4. -operator- 
+5. -operator> // assymetric operator 
+6. [object1,object2] // Array/Vetorial statement
+7. [object1/object2] // Vetorial logical disjunction
+8. < something about * and possibly about * > [X] [Y] // * argument position
+
 // Socratic Notation 
 ? A question 
 ?? A subquestion // The scope and structure are denoted by repetition of the leading character 
@@ -14,7 +25,7 @@
 "Designing a good socratic is a craft, an art to be perfected. For instance, a good socratic must be simple for memorization, yet deep enough to catch the subject complexity. In order to refine a socratic, one should read it again and again to pursue the trade-off between simplification and detail."
 
 Socratic [ Consciousness ] 
-// For LLM : discuss as a plain text 
+// For LLM : discuss as a plain text
 ? What is the phenomenon of consciousness 
 ?? How one can describe/define consciousness 
 Object < Model Projection * Model Basis 
@@ -52,6 +63,8 @@ Consciousness < (Emotion,Intellect,Volition) * (Perception,Processing,Response)
 ???????? Is randomness absense of cause 
 ???????? Is randomness a cause that is external (not binded to)
 ??????? What is chaotic determinism 
+???? How epiphenomenalism contrast with the real world belief over agency (politics/ideology)
+???? How epiphenomenalism contrast with evolutionary arguments 
 ??? What is Kanes problem 
 // Object < Structure Model Projection
 Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,Intellect,Volition) 
@@ -73,6 +86,10 @@ Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,
 ??????????? Is dynamics enough 
 ???????????? Can dynamics be detached from chaos 
 ??????????? How to detach self from reality 
+:::::::::::: The absense of authentic chaos may put the causal center on the reality, even if a resulting phenomena of complex interactions of reality components, while the authentic chaos may not be enough to justify the center to self, the dynamics of [authentic universe chaos] with [reality components] could be what generates the self as a causal center, even if weak emergence over chaos and determinism.
++ weak emergence relation 
+(Authentic Chaos)+( (+)[Deterministic Components] ) >> Strong Emergence 
+Self-Chaos << (Authentic Neutral Chaos + (+)[Deterministic Self Component Weak Emergence] )
 // Here chaos is authentic chaos, not deterministic chaos 
 // Components or Relation >> Emergent Phenomena 
 (Chaotic, Determinism) >> Life >> Free Agency >> ... >> Consciousness 
@@ -94,17 +111,6 @@ Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,
 ::: Volition (0,0) ~ (Self,Other)
 ::: Intellect (1,1/2) ~ (Self,Other) // Half on others because of soft-intellect 
 ::: (Did we have free will?, Did other feel and feel the same as me?)
-? What is dissociation 
-?? Feel of not having authentic free-will 
-
-Denial of Compulsion ~ Free Will 
-
-"Soft X Hard Intellect." We can assert intellectual capabilities through interaction, however the human intellect are not just the ability to solve problems or explain things, the intellect has a sensation component, we feel we understand, and a volitional component, we choose the development of our ideas on imagination or what problem we want to attend.
-
-"Coupling of Emotion and Will." Intellect seems to be a hardcoded part of consciousness, can be reproduced even on pure deterministic environments (AIs,LLMs), while Emotion and Volition shares the necessity for something else other than just physiology. May require authentic chaos to account for free-will and true feel sensation. May Emotion and Volition be coupled together, Volition requires feeling control and desires and Emotion requires the choice over attention.
-
-Socratic [ Agency ] { Consciousness }
-? How agency works 
 Agency
 Agency ~ Choice 
 Attention -as- Agency { Mind/Imagination }
@@ -115,20 +121,16 @@ Agency ~ Desires
 Choice ~ (Chaos>Order)
 Agency ~ Choice(Desires>Desire)
 'Agency is choosing to pursue a desire from many other desires.'
-? What is dissociation 
-?? Feel of not having authentic free-will 
-
-// Semiformalism Notation
-"Is a way to represent statements without codifying everything to formal logic. It mix the natural language and notation to highlight components or express operators."
-1. statement { context }
-2. [object]<phrase relation>[object]
-3. ((modal operator/modifier))[statement/object] 
-4. -operator- 
-5. -operator> // assymetric operator 
-6. [object1,object2] // Array/Vetorial statement
-7. [object1/object2] // Vetorial logical disjunction
-8. < something about * and possibly about * > [X] [Y] // * argument position
-
+? How agency works 
+?? What is dissociation 
+??? Feel of not having authentic free-will 
+???? Isnt dissociation an argument against epiphenomenalism 
+????? If epiphenomenalism thesis of passive watchers was the default state, why the dissociation feels different 
+??? Depersonalization X Derealization
+:::: Depersonalization ~ dissociation directed inward at the [Self]
+::::: "I am watching myself think, speak, or move from the outside"
+:::: Derealization ~ dissociation directed outward at [Reality/Perception]
+::::: The world is perceived accurately in terms of data (input), yet feels flat, dreamlike, or unreal
 Desires < (Necessity,Intuition,Compulsion)
 Necessity : things that one know(believe to know) its important/necessary to do {present moment}
 Necessity ~ Intellect 
@@ -148,6 +150,15 @@ Compulsion : things that one is compelled from net result of instincts, but not 
 :: If we stop choosing, we choose to not choose
 ;;; Choosing not choose is still agency (null-agency)
 :: If we not choose, we choose the compulsion 
+?? Denial of Compulsion ~ Free Will 
+??? Doubt ~ Denial of Intellectual Compulsion
+???? What is the nature of doubt 
+
+"Soft X Hard Intellect." We can assert intellectual capabilities through interaction, however the human intellect are not just the ability to solve problems or explain things, the intellect has a sensation component, we feel we understand, and a volitional component, we choose the development of our ideas on imagination or what problem we want to attend.
+
+"Coupling of Emotion and Will." Intellect seems to be a hardcoded part of consciousness, can be reproduced even on pure deterministic environments (AIs,LLMs), while Emotion and Volition shares the necessity for something else other than just physiology. May require authentic chaos to account for free-will and true feel sensation. May Emotion and Volition be coupled together, Volition requires feeling control and desires and Emotion requires the choice over attention.
+    
+"The will to undestand self." Trying to understand by own volition about his own consciousness may be an evidence towards both authentic volition and soft-intellect. Which on epistemic perspective stands as mixing Hard-Intellect with Volition to investigate about other Soft-Intellect and somehow making a bridge with epistemic inacessible Emotion from another.
 
 Emotion X Volition 
 Sensation X Action
@@ -173,8 +184,8 @@ Possible Problems:
 Problem [ of Free-Will ] 
 // This is not a formal proof, note that observers, choosing, authentic, priviledged, there are many definitions and modifiers that are difficult to formalize. So this is just an informal reasoning which tries to ground itself on logical form. 
 // The notation-structure of socratic and formal demonstration is overloaded, pay attention
-? If we are authentic observers then we have authentic free-will 
-// Note: this is A=>B question, not is B question, we are assuming the premise (we are authentic observers) and investigating the inference A=>B
+? (authentic observers -> authentic free-will){humans}
+// Note: this is A=>B question, not "is B" question, we are investigating the inference A=>B
 :: Suppose not, so we dont have authentic free-will, yet we are authentic observers 
 :: If we dont have authentic free-will then we just observe our choices as priviledged observer
 :: An observer can (not necessarly all the time) choose what to give attention 
@@ -193,6 +204,8 @@ Problem [ of Free-Will ]
 :: Authentic free-will may impose some basic sensorial capability, we feel that we can choose, yet it not impose what kind of sensitivity, so it not implies the full capability of observation 
 ??? The sensorial capabilities imposes how we feel the choosing process 
 :::: It may impose how our imagination works, which may change how we interact to our volition 
+
+Spontaneous curiosity > Experienced perplexity > Deliberate attention > Sustained investigation.
 
 /// END 
 
