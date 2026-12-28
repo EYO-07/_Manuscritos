@@ -11,6 +11,7 @@
 ;;; Possible adversarial statement // A complement of an adversarial statement is denoted with :, while the adversarial of adversarial is denoted by ;
 > An hypothesis // Used to commit to a common premise 
 // Socratic can be interlocked by comments or dialectical inductions 
+"Designing a good socratic is a craft, an art to be perfected. For instance, a good socratic must be simple for memorization, yet deep enough to catch the subject complexity. In order to refine a socratic, one should read it again and again to pursue the trade-off between simplification and detail."
 
 Socratic [ Consciousness ] 
 // For LLM : discuss as a plain text 
@@ -25,13 +26,19 @@ Consciousness < (Emotion,Intellect,Volition) * (Perception,Processing,Response)
 2. Soft-Intellect ~ Conscious Intellect, cannot be dissociated from emotion and volition 
 ??? Domains of Hard-Intellect
 :::: Pattern Recognition, Generalization/Abstraction, Memorization, Comprehension/Interpretation 
-::: We can assert intellectual capabilities through interaction, however the human intellect are not just the ability to solve problems or explain things, the intellect has a sensation component, we feel we understand, and a volitional component, we choose the development of our ideas on imagination or what problem we want to attend 
-;;;; LLMs seems to have all intellectual capabilities, yet the underlying mechanism is pure simulation, is based on the probability of most likely response over a context 
+>>>> LLMs seems to have all hard-intellectual capabilities, yet the underlying mechanism is pure simulation, is based on the probability of most likely response over a context 
 ;;;;; "Just a simulation" seems to underestimate what mathematical model means, a mathematical model for a physical law may have a deeper meaning and LLMs are indeed mathematical models
 ?????? Could a mathematical model catches the exact causal structure of a phenomena 
 ?????? Could a simulation share emergent properties with what it models 
 ;;;;; May the underlying phisiology be not so relevant to assert about emergent phenomena
 ?????? Do the phenomena of human consciousness cares about underlying neuron phisiology
+??? Domains of Soft-Intellect 
+:::: Imagination, Feel of (Comprehension X Doubt)
+????? What is the nature of a joke 
+:::::: It may have an intellectual domain and an emotional domain 
+:::::: A joke may induce a doubt, a necessity for explanation to make sense, or may induce a subconscious comprehension which requires an effort to make it conscious 
+??????? What is the nature of laugh
+:::::::: May the laugh be a mechanism to make consciousness sync with subconscious comprehension
 ?? Consciousness ~ Feel/Sensation, Emotion 
 ??? Is possible to explain the phenomenon of sensation without assuming that the other knew what sensation is 
 :::: Frank Jackson s Knowledge Argument (Mary’s Room)
@@ -61,6 +68,11 @@ Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,
 ????????? What is weak emergence 
 ????????? What properties are necessary for strong emergence 
 ?????????? Is authentic chaos what differentiate between strong and weak emergence 
+??????????? Does strong emergence actually require authentic randomness
+?????????? What is necessary to detach the causal center from what already exists 
+??????????? Is dynamics enough 
+???????????? Can dynamics be detached from chaos 
+??????????? How to detach self from reality 
 // Here chaos is authentic chaos, not deterministic chaos 
 // Components or Relation >> Emergent Phenomena 
 (Chaotic, Determinism) >> Life >> Free Agency >> ... >> Consciousness 
@@ -80,11 +92,16 @@ Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,
 :: About consciousness, the intellectual consciousness seems the less troublesome, the volitional consciousness seems the most difficult to assert and the emotional consciousness is only troublesome to assert for others.
 ::: Emotion (1,0) ~ (Self,Other)
 ::: Volition (0,0) ~ (Self,Other)
-::: Intellect (1,1) ~ (Self,Other)
+::: Intellect (1,1/2) ~ (Self,Other) // Half on others because of soft-intellect 
 ::: (Did we have free will?, Did other feel and feel the same as me?)
-"Intellect seems to be a hardcoded part of consciousness, can be reproduced even on pure deterministic environments (AIs,LLMs), while Emotion and Volition shares the necessity for something else other than just physiology. May require authentic chaos to account for free-will and true feel sensation. May Emotion and Volition be coupled together, Volition requires feeling control and desires and Emotion requires the choice over attention."
 ? What is dissociation 
 ?? Feel of not having authentic free-will 
+
+Denial of Compulsion ~ Free Will 
+
+"Soft X Hard Intellect." We can assert intellectual capabilities through interaction, however the human intellect are not just the ability to solve problems or explain things, the intellect has a sensation component, we feel we understand, and a volitional component, we choose the development of our ideas on imagination or what problem we want to attend.
+
+"Coupling of Emotion and Will." Intellect seems to be a hardcoded part of consciousness, can be reproduced even on pure deterministic environments (AIs,LLMs), while Emotion and Volition shares the necessity for something else other than just physiology. May require authentic chaos to account for free-will and true feel sensation. May Emotion and Volition be coupled together, Volition requires feeling control and desires and Emotion requires the choice over attention.
 
 Socratic [ Agency ] { Consciousness }
 ? How agency works 
