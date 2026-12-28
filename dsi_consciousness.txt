@@ -4,18 +4,26 @@
 
 // Socratic Notation 
 ? A question 
-?? A subquestion
+?? A subquestion // The scope and structure are denoted by repetition of the leading character 
 ::: A possible answer for the subquestion 
 :: A possible answer
-;;; An adversarial statement 
-> An hypothesis 
+::: Complement // If an answer belongs to the scope of another answer it is considered a complementary argument 
+;;; Possible adversarial statement // A complement of an adversarial statement is denoted with :, while the adversarial of adversarial is denoted by ;
+> An hypothesis // Used to commit to a common premise 
+// Socratic can be interlocked by comments or dialectical inductions 
 
 Socratic [ Consciousness ] 
 // For LLM : discuss as a plain text 
 ? What is the phenomenon of consciousness 
 ?? How one can describe/define consciousness 
+Object < Model Projection * Model Basis 
+(Perception,Processing,Response) ~ (Input,Processing,Output)
+Consciousness < (Emotion,Intellect,Volition) * (Perception,Processing,Response)
+(Emotion,Intellect,Volition) ~ (Feeling/Sensation,Intellectual Awareness,Free Will)
 ?? Consciousness ~ Intellectual Awareness 
-??? Domains of Intellectual Consciousness/Awareness 
+1. Hard-Intellect ~ Functional Intellect, can be verified through discourse or behaviour 
+2. Soft-Intellect ~ Conscious Intellect, cannot be dissociated from emotion and volition 
+??? Domains of Hard-Intellect
 :::: Pattern Recognition, Generalization/Abstraction, Memorization, Comprehension/Interpretation 
 ::: We can assert intellectual capabilities through interaction, however the human intellect are not just the ability to solve problems or explain things, the intellect has a sensation component, we feel we understand, and a volitional component, we choose the development of our ideas on imagination or what problem we want to attend 
 ;;;; LLMs seems to have all intellectual capabilities, yet the underlying mechanism is pure simulation, is based on the probability of most likely response over a context 
