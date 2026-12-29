@@ -1,6 +1,7 @@
 /// BEGIN 
 
 // BEWARE HUMAN, you may dissociate reading this! Be sure to strongly believe on your free will, and if you start feeling you are beginning to dissociate, stop studying and go do something else. Its natural to rational mind to be apart from what we are testing, so it can be tested without bias, you may not do this on consciousness subject.
+// For human : readable using c++ coding highlight and monospaced fonts
 
 // Semiformalism Notation
 "Is a way to represent statements without codifying everything to formal logic. It mix the natural language and notation to highlight components or express operators."
@@ -125,7 +126,7 @@ Self-Chaos << (Authentic Neutral Chaos + (+)[Deterministic Self Component Weak E
 ??????? How about the self-interest, we want to feel or to understand something 
 :: About consciousness, the intellectual consciousness seems the less troublesome, the volitional consciousness seems the most difficult to assert and the emotional consciousness is only troublesome to assert for others.
 ::: Emotion (1,0) ~ (Self,Other)
-::: Volition (0,0) ~ (Self,Other)
+::: Volition (1/2,0) ~ (Self,Other) // Half on self, while we cant fully comprehend, we feel it 
 ::: Intellect (1,1/2) ~ (Self,Other) // Half on others because of soft-intellect 
 ::: (Did we have free will?, Did other feel and feel the same as me?)
 Agency
