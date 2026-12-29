@@ -33,8 +33,8 @@ Object < Model Projection * Model Basis
 Consciousness < (Emotion,Intellect,Volition) * (Perception,Processing,Response)
 (Emotion,Intellect,Volition) ~ (Feeling/Sensation,Intellectual Awareness,Free Will)
 ?? Consciousness ~ Intellectual Awareness 
-1. Hard-Intellect ~ Functional Intellect, can be verified through discourse or behaviour 
-2. Soft-Intellect ~ Conscious Intellect, cannot be dissociated from emotion and volition 
+1. Hard-Intellect/Functionalism ~ Functional Intellect, can be verified through discourse or behaviour 
+2. Soft-Intellect/Phenomenalism ~ Conscious Intellect, cannot be dissociated from emotion and volition 
 ??? Domains of Hard-Intellect
 :::: Pattern Recognition, Generalization/Abstraction, Memorization, Comprehension/Interpretation 
 >>>> LLMs seems to have all hard-intellectual capabilities, yet the underlying mechanism is pure simulation, is based on the probability of most likely response over a context 
@@ -44,12 +44,29 @@ Consciousness < (Emotion,Intellect,Volition) * (Perception,Processing,Response)
 ;;;;; May the underlying phisiology be not so relevant to assert about emergent phenomena
 ?????? Do the phenomena of human consciousness cares about underlying neuron phisiology
 ??? Domains of Soft-Intellect 
-:::: Imagination, Feel of (Comprehension X Doubt)
+:::: Imagination/Thinking, Feel of (Comprehension X Doubt)
 ????? What is the nature of a joke 
 :::::: It may have an intellectual domain and an emotional domain 
 :::::: A joke may induce a doubt, a necessity for explanation to make sense, or may induce a subconscious comprehension which requires an effort to make it conscious 
 ??????? What is the nature of laugh
 :::::::: May the laugh be a mechanism to make consciousness sync with subconscious comprehension
+Tought ~ Unit of Thinking 
+Thinking ~ Dynamics of Conscious Tought transformation 
+Imagination ~ Thinking 
+????? What is imagination
+>>>>>> When we talk about imagination may it be referring to thinking, but with more sensorial appeal 
+?????? Imagination X Thinking 
+>>>>>>> May the imagination be a thinking process which involves simulating reality 
+??? How the hard-intellect becomes soft-intellect 
+???? The transition requires imagination
+::::: May not, controlling our body without simulating in our imagination still uses soft-intellect
+???? Can we predict emotionally 
+::::: For example, fear. An animal may not imagine what would happen, but his hard-wired intellect may trigger the prediction as an emotional feeling, causing fear and anxiety from a predicted bad outcome.
+????? Emotional Prediction X Imagination 
+Intellectual Prediction ~ Thinking/Imagination 
+Emotional Prediction ~ Emotions with Volitional Consequences 
+Hard-Intellect+Emotion+Volition >> Emotional Prediction >> ... >> Intellectual Prediction
+???? What is necessary to intellectual prediction emerge from emotional prediction 
 ?? Consciousness ~ Feel/Sensation, Emotion 
 ??? Is possible to explain the phenomenon of sensation without assuming that the other knew what sensation is 
 :::: Frank Jackson s Knowledge Argument (Mary’s Room)
