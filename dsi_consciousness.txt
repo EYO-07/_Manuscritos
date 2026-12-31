@@ -26,151 +26,152 @@
 "Designing a good socratic is a craft, an art to be perfected. For instance, a good socratic must be simple for memorization, yet deep enough to catch the subject complexity. In order to refine a socratic, one should read it again and again to pursue the trade-off between simplification and detail."
 
 Socratic [ Consciousness ] 
-// For LLM : discuss as a plain text
-? What is the phenomenon of consciousness 
-?? How one can describe/define consciousness 
+// For LLM: discuss as a plain text
+? What is the phenomenon of consciousness
+?? How can one describe or define consciousness
 Object < Model Projection * Model Basis 
-(Perception,Processing,Response) ~ (Input,Processing,Output)
-Consciousness < (Emotion,Intellect,Volition) * (Perception,Processing,Response)
-(Emotion,Intellect,Volition) ~ (Feeling/Sensation,Intellectual Awareness,Free Will)
-?? Consciousness ~ Intellectual Awareness 
-1. Hard-Intellect/Functionalism ~ Functional Intellect, can be verified through discourse or behaviour 
-2. Soft-Intellect/Phenomenalism ~ Conscious Intellect, cannot be dissociated from emotion and volition 
-??? Domains of Hard-Intellect
+(Perception, Processing, Response) ~ (Input, Processing, Output)
+Consciousness < (Emotion, Intellect, Volition) * (Perception, Processing, Response)
+// Emotion, Intellect, and Volition are axes/directions, not containers or compartments. They may overlap.
+?? Intellect
+1. Hard-Intellect/Functionalism ~ Functional intellect, which can be verified through discourse or behavior 
+2. Soft-Intellect/Phenomenalism ~ Conscious intellect, which cannot be dissociated from emotion and volition
+??? Domains of Hard-Intellect 
 :::: Pattern Recognition, Generalization/Abstraction, Memorization, Comprehension/Interpretation 
->>>> LLMs seems to have all hard-intellectual capabilities, yet the underlying mechanism is pure simulation, is based on the probability of most likely response over a context 
-;;;;; "Just a simulation" seems to underestimate what mathematical model means, a mathematical model for a physical law may have a deeper meaning and LLMs are indeed mathematical models
-?????? Could a mathematical model catches the exact causal structure of a phenomena 
-?????? Could a simulation share emergent properties with what it models 
-;;;;; May the underlying phisiology be not so relevant to assert about emergent phenomena
-?????? Do the phenomena of human consciousness cares about underlying neuron phisiology
+>>>> LLMs seem to have all hard-intellectual capabilities, yet the underlying mechanism is pure simulation and is based on the probability of the most likely response over a context
+;;;;; "Just a simulation" seems to underestimate what a mathematical model means. A mathematical model for a physical law may have a deeper meaning, and LLMs are indeed mathematical models
+?????? Could a mathematical model capture the exact causal structure of a phenomenon 
+?????? Could a simulation share emergent properties with what it models
+;;;;; The underlying physiology may not be so relevant to assertions about emergent phenomena
+?????? Does the phenomenon of human consciousness care about underlying neuron physiology
+::::::: We only know the underlying mechanism of neuron phisiology because we(humanity) studied it through science/biology, consciousness is located on a layer above the microscopic phisiology 
 ??? Domains of Soft-Intellect 
-:::: Imagination/Thinking, Feel of (Comprehension X Doubt)
-????? What is the nature of a joke 
-:::::: It may have an intellectual domain and an emotional domain 
-:::::: A joke may induce a doubt, a necessity for explanation to make sense, or may induce a subconscious comprehension which requires an effort to make it conscious 
-??????? What is the nature of laugh
-:::::::: May the laugh be a mechanism to make consciousness sync with subconscious comprehension
-Tought ~ Unit of Thinking 
-Thinking ~ Dynamics of Conscious Tought transformation 
+:::: Imagination/Thinking, Feeling of (Comprehension X Doubt)
+????? What is the nature of a joke
+:::::: It may have an intellectual domain and an emotional domain
+:::::: A joke may induce doubt—a necessity for explanation to make sense—or may induce a subconscious comprehension that requires effort to make conscious
+??????? What is the nature of laughter
+:::::::: May laughter be a mechanism to make consciousness sync with subconscious comprehension?
+Thought ~ Unit of Thinking 
+Thinking ~ Dynamics of Conscious Thought Transformation 
 Imagination ~ Thinking 
 ????? What is imagination
->>>>>> When we talk about imagination may it be referring to thinking, but with more sensorial appeal 
-?????? Imagination X Thinking 
->>>>>>> May the imagination be a thinking process which involves simulating reality 
-??? How the hard-intellect becomes soft-intellect 
+>>>>>> When we talk about imagination, we may be referring to thinking, but with more sensorial appeal
+?????? May imagination be a thinking process that involves simulating reality
+??? How does hard-intellect become soft-intellect
 ???? The transition requires imagination
-::::: May not, controlling our body without simulating in our imagination still uses soft-intellect
-???? Can we predict emotionally 
-::::: For example, fear. An animal may not imagine what would happen, but his hard-wired intellect may trigger the prediction as an emotional feeling, causing fear and anxiety from a predicted bad outcome.
+::::: Not necessarily; controlling our body without simulating in our imagination still uses soft-intellect.
+???? Can we predict emotionally
+::::: For example, fear: an animal may not imagine what would happen, yet its hard-wired intellect may trigger the prediction as an emotional feeling, causing fear and anxiety from a predicted bad outcome
 ????? Emotional Prediction X Imagination 
 Intellectual Prediction ~ Thinking/Imagination 
 Emotional Prediction ~ Emotions with Volitional Consequences 
-Hard-Intellect+Emotion+Volition >> Emotional Prediction >> ... >> Intellectual Prediction
-???? What is necessary to intellectual prediction emerge from emotional prediction 
-?? Consciousness ~ Feel/Sensation, Emotion 
-??? Is possible to explain the phenomenon of sensation without assuming that the other knew what sensation is 
-:::: Frank Jackson s Knowledge Argument (Mary’s Room)
-::: One has complete certain about his own feelings, yet it cannot assert for sure if another have feelings or are just emulating it through language/behaviour, and if the another feels, it feels the same as ourselves 
-?? Consciousness ~ Agency, Free Will 
-??? What is epiphenomenalism 
-:::: Agency is an illusion, agency is a result of our brain phisiology 
-;;;;; The authentic randomness is the loophole of physical world 
-?????? What is authentic randomness 
+?? Emotion 
+??? Is it possible to explain the phenomenon of sensation without assuming that the other knew what sensation is
+:::: One has complete certainty about ones own feelings, yet one cannot assert for sure whether another has feelings or is merely emulating them through language/behavior, and if the other feels, whether it feels the same as it does to oneself
+:::: Frank Jackson s Knowledge Argument (Mary s Room)
+?? Volition 
+??? What is epiphenomenalism
+:::: Agency is an illusion; agency is a result of our brain physiology
+;;;;; Authentic randomness is the loophole of the physical world, you cant easily explain or deny using it
+?????? What is authentic randomness
+::::::: A true randomness, different from chaotic determinism
 ??????? What is randomness
-???????? Is randomness absense of cause 
-???????? Is randomness a cause that is external (not binded to)
+???????? Is randomness the absence of cause
+???????? Is randomness a cause that is external to (not bound to) the system
 ??????? What is chaotic determinism 
-???? How epiphenomenalism contrast with the real world belief over agency (politics/ideology)
-???? How epiphenomenalism contrast with evolutionary arguments 
-??? What is Kanes problem 
-// Object < Structure Model Projection
-Consciousness < (Feeling Sensation,Intellectual Awareness,Free Will) ~ (Emotion,Intellect,Volition) 
-// Emotion, Intellect, Volition are axes/directions, not containers or compartments. They may overlap.
-? How the phenomenon of consciousness is produced 
-?? If the underlying physiology of brain was completely deterministic, is still possible to have consciousness 
-??? Is possible to have free will on a completely deterministic physiology 
-??? If the physiology is mixed by deterministic and chaotic processes, is this enough for free will 
-:::: Even if authentic randomness breaks deterministic chains, randomness alone doesnt feel like control. If your brain chooses Coffee over Tea because a quantum event fired randomly, you didnt author the choice
-;;;;; May be true if you consider the randomness as something outside self (universe neutral chaos), but if the self-randomness is something else, something intrisic of self-consciousness so its is attached to it 
->>>>>> The phenomenology of self and consciousness may be considered emergent, which means that it is induced but not exclusively binded by what existed before, so one could metaphysically model it as a causal center. An object P has a center, another Q has another, an emergent phenomena from dinamical interaction between P and Q forms a new center which stays between P and Q.
-??????? Can an emergent phenomena be authentic without authentic chaos 
-???????? Strong Emergence X Weak Emergence 
-????????? What is weak emergence 
-????????? What properties are necessary for strong emergence 
-?????????? Is authentic chaos what differentiate between strong and weak emergence 
-??????????? Does strong emergence actually require authentic randomness
-?????????? What is necessary to detach the causal center from what already exists 
-??????????? Is dynamics enough 
-???????????? Can dynamics be detached from chaos 
-??????????? How to detach self from reality 
-:::::::::::: The absense of authentic chaos may put the causal center on the reality, even if a resulting phenomena of complex interactions of reality components, while the authentic chaos may not be enough to justify the center to self, the dynamics of [authentic universe chaos] with [reality components] could be what generates the self as a causal center, even if weak emergence over chaos and determinism.
-+ weak emergence relation 
-(Authentic Chaos)+( (+)[Deterministic Components] ) >> Strong Emergence 
-Self-Chaos << (Authentic Neutral Chaos + (+)[Deterministic Self Component Weak Emergence] )
-// Here chaos is authentic chaos, not deterministic chaos 
+:::::::: A deterministic process reproduce exactly the same results if the initial conditions are unchanged. Chaotic determinism is a simulation of unpredictability of a chaotic process through a deterministic process
+???? How does epiphenomenalism contrast with real-world beliefs about agency (politics/ideology)
+???? How does epiphenomenalism contrast with evolutionary arguments
+???? What is Kanes problem
+? How is the phenomenon of consciousness produced
+?? If the underlying physiology of the brain were completely deterministic, would it still be possible to have consciousness
+??? Is it possible to have free will in a completely deterministic physiology
+??? If the physiology is a mix of deterministic and chaotic processes, is this enough for free will
+:::: Even if authentic randomness breaks deterministic chains, randomness alone doesnt feel like control. If your brain chooses coffee over tea because a quantum event fired randomly, you didnt author the choice
+;;;;; That may be true if you consider randomness as something outside the self (universe-neutral chaos), but if self-randomness is something else, something intrinsic to self-consciousness, then it is attached to it 
 // Components or Relation >> Emergent Phenomena 
-(Chaotic, Determinism) >> Life >> Free Agency >> ... >> Consciousness 
-? How one assure another have consciousness 
->> We have absolute certain about our own feelings
-??? How we assure another entity feels
-??? How we assure it feels in same fashion as self 
-:: We can assure another understand a subject by interacting with his reasoning 
-;;; But understand is not only a hard-wired phenomenon, we feel we understand
-:: We dont have means to assure we have free will as we could be just watching our own decisions instead of acting to choose, yet we believe on it
-??? If we dont have means to assure the own free will, how one can assure for another 
->>> Agency is not true free will, so we watch ourselves choosing 
-???? What is the action of watching, is this just a sensation or it has agent component 
-????? Can we watch as an effective observer without choosing where to look or where to pay attention 
-:::::: Something else triggers our attention, like a external sound 
-??????? How about the self-interest, we want to feel or to understand something 
-:: About consciousness, the intellectual consciousness seems the less troublesome, the volitional consciousness seems the most difficult to assert and the emotional consciousness is only troublesome to assert for others.
-::: Emotion (1,0) ~ (Self,Other)
-::: Volition (1/2,0) ~ (Self,Other) // Half on self, while we cant fully comprehend, we feel it 
-::: Intellect (1,1/2) ~ (Self,Other) // Half on others because of soft-intellect 
-::: (Did we have free will?, Did other feel and feel the same as me?)
+(Authentic Chaotic, Determinism) >> Life >> Free Agency >> ... >> Consciousness 
+>> The phenomenology of self and consciousness may be considered emergent, which means that it is induced by (but not exclusively bound to) what existed before, so one could metaphysically model it as a causal center. Object P has a center, another object Q has another; an emergent phenomenon from the dynamical interaction between P and Q forms a new center that stays between P and Q
+??? Can an emergent phenomenon be authentic without authentic chaos
+???? What is weak emergence
+???? What is strong emergence
+????? What properties are necessary for strong emergence
+????? Does strong emergence actually require authentic randomness
+???? Strong Emergence X Weak Emergence 
+????? Is authentic chaos what differentiates between strong and weak emergence
+??? What is necessary to detach the causal center from what already exists
+???? Is dynamics enough
+????? Can dynamics be detached from chaos
+??? How do we detach the self from reality
+:::: The absence of authentic chaos may place the causal center on reality, even if it is a resulting phenomenon of complex interactions of reality components; while authentic chaos may not be enough to justify the center to the self, the dynamics of [authentic universe chaos] with [reality components] could be what generates the self as a causal center, even as weak emergence over chaos and determinism
+// + weak emergence relation 
+(Authentic Chaos) + ((+)[Deterministic Components]) >> Strong Emergence 
+Self-Chaos << (Authentic Neutral Chaos + (+)[Deterministic Self Component Weak Emergence]) 
+? How does one assure that another has consciousness
+>> We have absolute certainty about our own feelings
+??? How do we assure that another entity feels
+??? How do we assure that it feels in the same fashion as the self
+:: We can assure that another understands a subject by interacting with their reasoning
+;;; But understanding is not only a hard-wired phenomenon; we feel that we understand
+:: We dont have the means to assure we have free will, as we could just be watching our own decisions instead of acting to choose, yet we believe in it
+??? If we dont have the means to assure our own free will, how can one assure it for another
+>>> Agency is not true free will, so we watch ourselves choosing. 
+???? What is the action of watching? Is this just a sensation, or does it have an agent component? 
+????? Can we watch as an effective observer without choosing where to look or where to pay attention? 
+:::::: Something else triggers our attention, like an external sound. 
+??????? What about self-interest? We want to feel or to understand something. 
+:: Regarding consciousness, intellectual consciousness seems the least troublesome, volitional consciousness seems the most difficult to assert, and emotional consciousness is only troublesome to assert for others.
+::: Emotion (1, 0) ~ (Self, Other) // We feel, even on illusion, the illusion feels real 
+::: Volition (1/2, 0) ~ (Self, Other) // Half on self: while we can't fully comprehend it, we feel it.
+::: Intellect (1, 1/2) ~ (Self, Other) // Half on others because of soft-intellect.
 Agency
 Agency ~ Choice 
-Attention -as- Agency { Mind/Imagination }
-'Choosing what to give attention is an agency of mind.'
-Body Movement -as- Agency { Body }
+Attention-as-Agency { Mind/Imagination }
+'Choosing what to give attention to is an agency of mind.'
+Body Movement-as-Agency { Body }
 'Choosing what to do with our body is an agency of body.'
 Agency ~ Desires
-Choice ~ (Chaos>Order)
-Agency ~ Choice(Desires>Desire)
+Choice ~ (Chaos > Order)
+Agency ~ Choice(Desires > Desire)
 'Agency is choosing to pursue a desire from many other desires.'
-? How agency works 
-?? What is dissociation 
-??? Feel of not having authentic free-will 
-???? Isnt dissociation an argument against epiphenomenalism 
-????? If epiphenomenalism thesis of passive watchers was the default state, why the dissociation feels different 
+? How does agency work
+?? What is dissociation
+??? The feeling of not having authentic free will. 
+???? Isnt dissociation an argument against epiphenomenalism? 
+????? If the epiphenomenalism thesis of passive watchers were the default state, why would dissociation feel different
 ??? Depersonalization X Derealization
 :::: Depersonalization ~ dissociation directed inward at the [Self]
-::::: "I am watching myself think, speak, or move from the outside"
+::::: "I am watching myself think, speak, or move from the outside."
 :::: Derealization ~ dissociation directed outward at [Reality/Perception]
-::::: The world is perceived accurately in terms of data (input), yet feels flat, dreamlike, or unreal
-Desires < (Necessity,Intuition,Compulsion)
-Necessity : things that one know(believe to know) its important/necessary to do {present moment}
+::::: The world is perceived accurately in terms of data (input), yet feels flat, dreamlike, or unreal.
+Desires < (Necessity, Intuition, Compulsion)
+Necessity: things that one knows (believes to know) are important/necessary to do {present moment}
 Necessity ~ Intellect 
-Intuition : things that one believe its important, yet not fully understand why {present moment}
+Intuition: things that one believes are important, yet does not fully understand why {present moment}
 Intuition ~ Emotion 
-Compulsion : things that one is compelled from net result of instincts, but not believe or know(believe to know) is not important/necessary to do {present moment}
+Compulsion: things to which one is compelled by the net result of instincts, yet does not believe or know (believe to know) are important/necessary to do {present moment}
 <* is distant from * and closer to *> [compulsion] [self] [instincts]
 [necessity] <is closer to> [intellect/body mind]
 [intuition] <is closer to> [sensation/spiritual mind]
-(Main % Support)[Objective] // Natural Order Dialetics
+(Main % Support)[Objective] // Natural Order Dialectics
 (Necessity % (Intuition/Compulsion))[Physical Life]
 (Intuition % Compulsion)[Spiritual Life]
-( Necessity % (Intuition % Compulsion)[Spiritual Life] )[Physical Life]
+(Necessity % (Intuition % Compulsion)[Spiritual Life])[Physical Life]
 (Physical % Spiritual)[Life]
 [self] <chooses between> [Necessity / Intuition / Compulsion] // Agency 
-? Can we choose not to choose, what inner contradictions arises from this question 
-:: If we stop choosing, we choose to not choose
-;;; Choosing not choose is still agency (null-agency)
-:: If we not choose, we choose the compulsion 
+? Where (interest, doubt, creativity) belongs
+:: Intuition; the feel that something is important to notice, question, or create
+:: Compulsion; driven by the instinct of intellect/volition—a dopamine-linked need to understand, resolve doubt, or create
+:: Necessity; knowing a subject is important to understand, question, or create, even without a clear goal
+Desires < ((Interest)Doubt)Creativity * ((Self)Imagination)Reality
+? Can we choose not to choose, and what inner contradictions arise from this question
+:: If we stop choosing, we choose not to choose
+;;; Choosing not to choose is still agency (null-agency)
+:: If we dont choose, we choose compulsion
 ?? Denial of Compulsion ~ Free Will 
 ??? Doubt ~ Denial of Intellectual Compulsion
-???? What is the nature of doubt 
+???? What is the nature of doubt
 
 "Soft X Hard Intellect." We can assert intellectual capabilities through interaction, however the human intellect are not just the ability to solve problems or explain things, the intellect has a sensation component, we feel we understand, and a volitional component, we choose the development of our ideas on imagination or what problem we want to attend.
 
