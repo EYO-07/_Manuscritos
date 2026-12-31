@@ -105,9 +105,9 @@ Emotional Prediction ~ Emotions with Volitional Consequences
 ????? Can dynamics be detached from chaos
 ??? How do we detach the self from reality
 :::: The absence of authentic chaos may place the causal center on reality, even if it is a resulting phenomenon of complex interactions of reality components; while authentic chaos may not be enough to justify the center to the self, the dynamics of [authentic universe chaos] with [reality components] could be what generates the self as a causal center, even as weak emergence over chaos and determinism
-// + weak emergence relation 
+// + weak emergence binary relation, (+)[...] general weak emergence 
 (Authentic Chaos) + ((+)[Deterministic Components]) >> Strong Emergence 
-Self-Chaos << (Authentic Neutral Chaos + (+)[Deterministic Self Component Weak Emergence]) 
+Self-Imbued-With-Chaos << (Authentic-Neutral-Chaos + (+)[Deterministic-Self-Component-Emergence]) 
 ? How does one assure that another has consciousness
 >> We have absolute certainty about our own feelings
 ??? How do we assure that another entity feels
@@ -146,6 +146,10 @@ Agency ~ Choice(Desires > Desire)
 :::: Derealization ~ dissociation directed outward at [Reality/Perception]
 ::::: The world is perceived accurately in terms of data (input), yet feels flat, dreamlike, or unreal.
 Desires < (Necessity, Intuition, Compulsion)
+? What is a desire 
+?? Is desire a thread of thought which could lead to an action or a desire is a concrete imagination of an action 
+? What determines which desire to select
+?? Is "determines" begging determinism in this question 
 Necessity: things that one knows (believes to know) are important/necessary to do {present moment}
 Necessity ~ Intellect 
 Intuition: things that one believes are important, yet does not fully understand why {present moment}
