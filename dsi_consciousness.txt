@@ -139,11 +139,18 @@ Agency ~ Desires
 Choice ~ (Chaos > Order)
 Agency ~ Choice(Desires > Desire)
 'Agency is choosing to pursue a desire from many other desires.'
-? Agency ~ Sense of self as a unit 
-:: Agency seems to be important for the convergence of unity, as the body cannot move on contradictory actions, it must pursue one action by filtering/regulating other desires 
 ? Does consciousness requires agency 
 ?? Can we imagine without being able to control our thoughts
 ?? Can we feel without being able to concentrate attention on something 
+?? Agency ~ Sense of self as an unit 
+::: Agency seems to be important for the convergence of unity, as the body cannot move on contradictory actions, it must pursue one action by filtering/regulating other desires 
+??? A collection of subconscious threads can be considered consciousness 
+:::: The lack of consciousness on non-dreaming-sleep may be exactly the dispersion of agency, while the agency becomes distributed over many subconscious processes 
+::::: May the dreaming state be the return of unified agency before the wake-up of the body and the vivid-dream the wake-up of the mind without wake-up of the body 
+???? Are we conscious during or sleep
+::::: On ordinary dream, despite being with limited agency/control, we feel it
+??? How about the control of our attention 
+;;; In dreaming state, even without full control of the development of the events, we still perform some kind of agency, a nightmare for example, we can still feel the need to run or fight
 ? How does agency work
 ?? What is dissociation
 ??? The feeling of not having authentic free will. 
